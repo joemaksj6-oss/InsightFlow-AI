@@ -1,0 +1,606 @@
+Order ID,Order Date,Ship Date,Ship Mode,Customer ID,Customer Name,Segment,City,State,Region,Category,Sub-Category,Product Name,Sales,Quantity,Discount,Profit
+US-NEW-2025-10377,2025-01-01,2025-01-03,First Class,CUST-1029,Customer 1029,Corporate,Boston,Massachusetts,East,Furniture,Furnishings,Eldon Executive Desk Pad,3408.0,8,0.3,-545.55
+US-NEW-2025-10460,2025-01-01,2025-01-06,Standard Class,CUST-1089,Customer 1089,Consumer,Newark,New Jersey,East,Furniture,Furnishings,Deflect-O Chair Mat Pro,6124.35,8,0.1,-114.05
+US-NEW-2025-10047,2025-01-01,2025-01-06,Standard Class,CUST-1102,Customer 1102,Corporate,San Francisco,California,West,Furniture,Tables,Bretford Training Desk,1576.58,4,0.3,-239.58
+US-NEW-2025-10201,2025-01-02,2025-01-07,Standard Class,CUST-1071,Customer 1071,Consumer,San Francisco,California,West,Furniture,Bookcases,O'Sullivan 5-Shelf Unit,1318.49,2,0.2,-74.95
+US-NEW-2025-10558,2025-01-02,2025-01-02,Same Day,CUST-1190,Customer 1190,Consumer,Atlanta,Georgia,South,Office Supplies,Paper,Hammermill Laser Print Ream,345.14,4,0.15,20.92
+US-NEW-2025-10472,2025-01-02,2025-01-04,First Class,CUST-1009,Customer 1009,Corporate,Newark,New Jersey,East,Furniture,Furnishings,Eldon Executive Desk Pad,844.5,2,0.2,-99.71
+US-NEW-2025-10301,2025-01-02,2025-01-05,Second Class,CUST-1114,Customer 1114,Consumer,Los Angeles,California,West,Technology,Accessories,SanDisk Extreme SSD 2TB,497.63,1,0.1,55.78
+US-NEW-2025-10443,2025-01-03,2025-01-08,Standard Class,CUST-1134,Customer 1134,Corporate,Houston,Texas,Central,Technology,Machines,Brother Enterprise Scanner,2414.92,5,0.0,387.3
+US-NEW-2025-10375,2025-01-04,2025-01-07,Second Class,CUST-1082,Customer 1082,Home Office,Atlanta,Georgia,South,Office Supplies,Appliances,Keurig Commercial Brewer,86.42,1,0.0,17.72
+US-NEW-2025-10080,2025-01-05,2025-01-10,Standard Class,CUST-1035,Customer 1035,Consumer,Seattle,Washington,West,Office Supplies,Paper,Hammermill Laser Print Ream,744.55,4,0.2,47.8
+US-NEW-2025-10110,2025-01-05,2025-01-10,Standard Class,CUST-1135,Customer 1135,Consumer,Los Angeles,California,West,Furniture,Tables,Bush Business L-Desk,1027.77,8,0.3,-173.84
+US-NEW-2025-10359,2025-01-06,2025-01-08,First Class,CUST-1146,Customer 1146,Consumer,Charlotte,North Carolina,South,Technology,Accessories,SanDisk Extreme SSD 2TB,5788.82,8,0.2,568.52
+US-NEW-2025-10422,2025-01-06,2025-01-11,Standard Class,CUST-1213,Customer 1213,Consumer,Chicago,Illinois,Central,Furniture,Bookcases,O'Sullivan 5-Shelf Unit,1326.34,7,0.3,-183.69
+US-NEW-2025-10455,2025-01-06,2025-01-08,First Class,CUST-1038,Customer 1038,Consumer,Philadelphia,Pennsylvania,East,Furniture,Chairs,Steelcase Series 1,558.95,2,0.4,-128.84
+US-NEW-2025-10398,2025-01-07,2025-01-12,Standard Class,CUST-1205,Customer 1205,Consumer,Denver,Colorado,West,Office Supplies,Paper,Xerox Multipurpose Paper Case,73.42,1,0.0,11.17
+US-NEW-2025-10002,2025-01-08,2025-01-13,Standard Class,CUST-1169,Customer 1169,Consumer,Seattle,Washington,West,Office Supplies,Appliances,Fellowes Powershred 99Ci,360.92,5,0.2,6.43
+US-NEW-2025-10002,2025-01-08,2025-01-13,Standard Class,CUST-1169,Customer 1169,Consumer,Seattle,Washington,West,Office Supplies,Appliances,Fellowes Powershred 99Ci,360.92,5,0.2,6.43
+US-NEW-2025-10331,2025-01-09,2025-01-14,Standard Class,CUST-1157,Customer 1157,Home Office,Houston,Texas,Central,Office Supplies,Appliances,Fellowes Powershred 99Ci,454.02,2,0.0,58.93
+US-NEW-2025-10380,2025-01-09,2025-01-14,Standard Class,CUST-1085,Customer 1085,Corporate,Newark,New Jersey,East,Furniture,Tables,Safco Conference Table 8ft,1350.08,6,0.4,-322.07
+US-NEW-2025-10435,2025-01-10,2025-01-12,First Class,CUST-1104,Customer 1104,Consumer,Seattle,Washington,West,Furniture,Bookcases,O'Sullivan 5-Shelf Unit,716.05,2,0.4,-196.6
+US-NEW-2025-10236,2025-01-10,2025-01-15,Standard Class,CUST-1077,Customer 1077,Corporate,Boston,Massachusetts,East,Furniture,Furnishings,Deflect-O Chair Mat Pro,4864.94,7,0.2,-223.29
+US-NEW-2025-10522,2025-01-11,2025-01-13,First Class,CUST-1017,Customer 1017,Consumer,Charlotte,North Carolina,South,Office Supplies,Binders,Wilson Jones View Binder,549.42,3,0.15,22.81
+US-NEW-2025-10486,2025-01-11,2025-01-16,Standard Class,CUST-1017,Customer 1017,Home Office,Dallas,Texas,Central,Office Supplies,Paper,Xerox Multipurpose Paper Case,194.74,5,0.1,14.2
+US-NEW-2025-10026,2025-01-11,2025-01-16,Standard Class,CUST-1187,Customer 1187,Corporate,Seattle,Washington,West,Office Supplies,Appliances,Keurig Commercial Brewer,281.17,2,0.15,21.84
+US-NEW-2025-10185,2025-01-11,2025-01-13,First Class,CUST-1058,Customer 1058,Consumer,Newark,New Jersey,East,Office Supplies,Storage,Sterilite Modular File Crate,906.22,8,0.0,177.12
+US-NEW-2025-10122,2025-01-11,2025-01-16,Standard Class,CUST-1179,Customer 1179,Corporate,New York City,New York,East,Technology,Copiers,Xerox WorkCentre 6515,5089.76,5,0.0,1189.22
+US-NEW-2025-10361,2025-01-11,2025-01-16,Standard Class,CUST-1038,Customer 1038,Consumer,Houston,Texas,Central,Technology,Accessories,Belkin USB-C Hub Pro,7317.27,7,0.0,1410.32
+US-NEW-2025-10168,2025-01-12,2025-01-17,Standard Class,CUST-1203,Customer 1203,Corporate,Seattle,Washington,West,Furniture,Chairs,HON Ignition Ergonomic Chair,1564.54,4,0.4,-419.43
+US-NEW-2025-10170,2025-01-12,2025-01-12,Same Day,CUST-1069,Customer 1069,Consumer,Minneapolis,Minnesota,Central,Technology,Copiers,Canon imageRUNNER Advance,718.97,1,0.1,78.04
+US-NEW-2025-10063,2025-01-13,2025-01-18,Standard Class,CUST-1211,Customer 1211,Corporate,Seattle,Washington,West,Technology,Accessories,Logitech MX Master Dock,8031.79,7,0.0,1766.39
+US-NEW-2025-10260,2025-01-14,2025-01-19,Standard Class,CUST-1169,Customer 1169,Consumer,Newark,New Jersey,East,Office Supplies,Paper,Hammermill Laser Print Ream,1148.94,6,0.0,204.54
+US-NEW-2025-10565,2025-01-14,2025-01-19,Standard Class,CUST-1206,Customer 1206,Consumer,Philadelphia,Pennsylvania,East,Technology,Machines,Epson EcoTank Commercial,3625.93,4,0.0,811.03
+US-NEW-2025-10587,2025-01-14,2025-01-19,Standard Class,CUST-1201,Customer 1201,Corporate,Chicago,Illinois,Central,Technology,Copiers,Xerox WorkCentre 6515,1244.34,1,0.0,298.94
+US-NEW-2025-10543,2025-01-14,2025-01-17,Second Class,CUST-1145,Customer 1145,Consumer,San Francisco,California,West,Furniture,Bookcases,Sauder Heritage Bookcase,1510.5,3,0.2,-106.11
+US-NEW-2025-10259,2025-01-14,2025-01-14,Same Day,CUST-1216,Customer 1216,Home Office,Newark,New Jersey,East,Technology,Accessories,Belkin USB-C Hub Pro,3514.66,6,0.0,609.5
+US-NEW-2025-10231,2025-01-15,2025-01-18,Second Class,CUST-1143,Customer 1143,Home Office,Philadelphia,Pennsylvania,East,Technology,Phones,Polycom Conference Unit,5643.22,8,0.2,483.38
+US-NEW-2025-10467,2025-01-15,2025-01-18,Second Class,CUST-1027,Customer 1027,Consumer,Seattle,Washington,West,Office Supplies,Binders,Wilson Jones View Binder,223.82,1,0.0,37.86
+US-NEW-2025-10144,2025-01-15,2025-01-17,First Class,CUST-1201,Customer 1201,Consumer,Charlotte,North Carolina,South,Office Supplies,Storage,Sterilite Modular File Crate,205.03,3,0.0,36.93
+US-NEW-2025-10006,2025-01-15,2025-01-20,Standard Class,CUST-1035,Customer 1035,Consumer,Nashville,Tennessee,South,Office Supplies,Binders,Wilson Jones View Binder,199.32,1,0.0,32.16
+US-NEW-2025-10419,2025-01-16,2025-01-21,Standard Class,CUST-1052,Customer 1052,Home Office,Seattle,Washington,West,Technology,Machines,HP LaserJet Pro MFP,1549.94,5,0.0,347.75
+US-NEW-2025-10339,2025-01-16,2025-01-19,Second Class,CUST-1116,Customer 1116,Consumer,San Francisco,California,West,Office Supplies,Paper,Xerox Multipurpose Paper Case,195.94,5,0.0,17.79
+US-NEW-2025-10287,2025-01-17,2025-01-20,Second Class,CUST-1149,Customer 1149,Corporate,Denver,Colorado,West,Technology,Phones,Cisco Smart IP Phone,3436.86,4,0.15,305.4
+US-NEW-2025-10115,2025-01-17,2025-01-22,Standard Class,CUST-1135,Customer 1135,Consumer,Newark,New Jersey,East,Technology,Accessories,Logitech MX Master Dock,1557.28,2,0.3,14.91
+US-NEW-2025-10431,2025-01-18,2025-01-21,Second Class,CUST-1089,Customer 1089,Home Office,Philadelphia,Pennsylvania,East,Technology,Machines,Epson EcoTank Commercial,1717.85,5,0.0,296.95
+US-NEW-2025-10265,2025-01-18,2025-01-20,First Class,CUST-1001,Customer 1001,Home Office,Atlanta,Georgia,South,Furniture,Chairs,Herman Miller Sayl Chair,679.8,2,0.2,-88.88
+US-NEW-2025-10348,2025-01-18,2025-01-23,Standard Class,CUST-1133,Customer 1133,Consumer,New York City,New York,East,Technology,Machines,Epson EcoTank Commercial,1852.07,4,0.0,366.28
+US-NEW-2025-10014,2025-01-19,2025-01-24,Standard Class,CUST-1173,Customer 1173,Consumer,Boston,Massachusetts,East,Technology,Copiers,Canon imageRUNNER Advance,2394.67,3,0.0,498.02
+US-NEW-2025-10250,2025-01-19,2025-01-24,Standard Class,CUST-1215,Customer 1215,Consumer,Boston,Massachusetts,East,Technology,Phones,Samsung Galaxy Enterprise,1483.36,3,0.15,149.41
+US-NEW-2025-10507,2025-01-19,2025-01-19,Same Day,CUST-1098,Customer 1098,Home Office,Minneapolis,Minnesota,Central,Furniture,Tables,Bretford Training Desk,2439.76,6,0.1,193.68
+US-NEW-2025-10268,2025-01-20,2025-01-25,Standard Class,CUST-1173,Customer 1173,Consumer,Minneapolis,Minnesota,Central,Furniture,Furnishings,Eldon Executive Desk Pad,558.07,4,0.4,-104.88
+US-NEW-2025-10031,2025-01-20,2025-01-25,Standard Class,CUST-1159,Customer 1159,Consumer,Philadelphia,Pennsylvania,East,Furniture,Chairs,Steelcase Series 1,2034.95,4,0.2,-199.86
+US-NEW-2025-10535,2025-01-20,2025-01-25,Standard Class,CUST-1087,Customer 1087,Corporate,Miami,Florida,South,Office Supplies,Binders,Fellowes Heavy-Duty Binder,1805.86,8,0.0,290.1
+US-NEW-2025-10076,2025-01-20,2025-01-25,Standard Class,CUST-1060,Customer 1060,Home Office,Los Angeles,California,West,Office Supplies,Binders,Fellowes Heavy-Duty Binder,85.51,2,0.1,8.55
+US-NEW-2025-10137,2025-01-20,2025-01-25,Standard Class,CUST-1069,Customer 1069,Corporate,San Francisco,California,West,Furniture,Chairs,Herman Miller Sayl Chair,1148.72,3,0.3,-108.62
+US-NEW-2025-10438,2025-01-21,2025-01-26,Standard Class,CUST-1133,Customer 1133,Consumer,San Francisco,California,West,Technology,Phones,Samsung Galaxy Enterprise,3220.94,3,0.0,737.53
+US-NEW-2025-10129,2025-01-21,2025-01-24,Second Class,CUST-1104,Customer 1104,Consumer,Houston,Texas,Central,Technology,Accessories,SanDisk Extreme SSD 2TB,2544.04,4,0.1,254.81
+US-NEW-2025-10206,2025-01-21,2025-01-26,Standard Class,CUST-1068,Customer 1068,Consumer,Seattle,Washington,West,Office Supplies,Appliances,Fellowes Powershred 99Ci,731.58,6,0.0,155.49
+US-NEW-2025-10126,2025-01-22,2025-01-27,Standard Class,CUST-1138,Customer 1138,Corporate,Miami,Florida,South,Office Supplies,Paper,Xerox Multipurpose Paper Case,699.34,4,0.15,64.85
+US-NEW-2025-10311,2025-01-22,2025-01-27,Standard Class,CUST-1089,Customer 1089,Corporate,Dallas,Texas,Central,Technology,Copiers,Xerox WorkCentre 6515,6713.64,7,0.0,1443.09
+US-NEW-2025-10346,2025-01-22,2025-01-25,Second Class,CUST-1210,Customer 1210,Consumer,Dallas,Texas,Central,Furniture,Chairs,Herman Miller Sayl Chair,648.54,3,0.3,-82.29
+US-NEW-2025-10366,2025-01-22,2025-01-24,First Class,CUST-1008,Customer 1008,Home Office,Newark,New Jersey,East,Office Supplies,Storage,Sterilite Modular File Crate,1063.26,7,0.0,180.4
+US-NEW-2025-10481,2025-01-22,2025-01-27,Standard Class,CUST-1142,Customer 1142,Corporate,Denver,Colorado,West,Technology,Copiers,Canon imageRUNNER Advance,3961.79,6,0.0,828.84
+US-NEW-2025-10421,2025-01-23,2025-01-28,Standard Class,CUST-1219,Customer 1219,Consumer,Los Angeles,California,West,Technology,Phones,Polycom Conference Unit,2755.07,3,0.0,538.98
+US-NEW-2025-10160,2025-01-23,2025-01-25,First Class,CUST-1156,Customer 1156,Corporate,San Francisco,California,West,Technology,Copiers,Xerox WorkCentre 6515,3981.99,8,0.0,789.89
+US-NEW-2025-10011,2025-01-23,2025-01-23,Same Day,CUST-1144,Customer 1144,Corporate,Nashville,Tennessee,South,Technology,Machines,Epson EcoTank Commercial,2143.85,7,0.0,344.42
+US-NEW-2025-10498,2025-01-24,2025-01-29,Standard Class,CUST-1144,Customer 1144,Consumer,Denver,Colorado,West,Office Supplies,Appliances,Keurig Commercial Brewer,851.64,4,0.0,174.91
+US-NEW-2025-10315,2025-01-24,2025-01-29,Standard Class,CUST-1126,Customer 1126,Corporate,Boston,Massachusetts,East,Technology,Machines,HP LaserJet Pro MFP,430.58,1,0.0,76.11
+US-NEW-2025-10017,2025-01-24,2025-01-27,Second Class,CUST-1203,Customer 1203,Consumer,Charlotte,North Carolina,South,Technology,Phones,Samsung Galaxy Enterprise,623.53,1,0.1,67.73
+US-NEW-2025-10391,2025-01-24,2025-01-29,Standard Class,CUST-1203,Customer 1203,Consumer,Chicago,Illinois,Central,Furniture,Furnishings,Deflect-O Chair Mat Pro,3513.25,8,0.3,-579.91
+US-NEW-2025-10078,2025-01-25,2025-01-27,First Class,CUST-1016,Customer 1016,Consumer,Houston,Texas,Central,Technology,Accessories,Belkin USB-C Hub Pro,2989.65,3,0.15,476.61
+US-NEW-2025-10376,2025-01-25,2025-01-27,First Class,CUST-1186,Customer 1186,Corporate,Atlanta,Georgia,South,Furniture,Bookcases,Sauder Heritage Bookcase,1181.39,2,0.3,-210.84
+US-NEW-2025-10229,2025-01-26,2025-01-29,Second Class,CUST-1066,Customer 1066,Home Office,Philadelphia,Pennsylvania,East,Technology,Accessories,Logitech MX Master Dock,3315.5,4,0.0,846.41
+US-NEW-2025-10462,2025-01-26,2025-01-29,Second Class,CUST-1153,Customer 1153,Consumer,Seattle,Washington,West,Office Supplies,Binders,Wilson Jones View Binder,540.12,6,0.15,4.47
+US-NEW-2025-10227,2025-01-26,2025-01-31,Standard Class,CUST-1111,Customer 1111,Corporate,Minneapolis,Minnesota,Central,Technology,Copiers,Xerox WorkCentre 6515,4211.41,6,0.2,63.55
+US-NEW-2025-10537,2025-01-26,2025-01-29,Second Class,CUST-1062,Customer 1062,Consumer,Denver,Colorado,West,Furniture,Tables,Safco Conference Table 8ft,2627.29,7,0.3,-315.3
+US-NEW-2025-10278,2025-01-26,2025-01-31,Standard Class,CUST-1214,Customer 1214,Consumer,Newark,New Jersey,East,Technology,Phones,Samsung Galaxy Enterprise,2509.06,8,0.0,602.14
+US-NEW-2025-10554,2025-01-26,2025-01-31,Standard Class,CUST-1052,Customer 1052,Corporate,Minneapolis,Minnesota,Central,Technology,Machines,Epson EcoTank Commercial,2199.77,2,0.0,381.1
+US-NEW-2025-10487,2025-01-26,2025-01-31,Standard Class,CUST-1146,Customer 1146,Consumer,Los Angeles,California,West,Furniture,Tables,Bush Business L-Desk,373.31,2,0.2,-8.17
+US-NEW-2025-10284,2025-01-27,2025-01-29,First Class,CUST-1024,Customer 1024,Home Office,Boston,Massachusetts,East,Office Supplies,Appliances,Keurig Commercial Brewer,451.35,2,0.0,74.15
+US-NEW-2025-10400,2025-01-27,2025-01-27,Same Day,CUST-1215,Customer 1215,Corporate,Boston,Massachusetts,East,Furniture,Chairs,Herman Miller Sayl Chair,2230.46,4,0.1,-33.01
+US-NEW-2025-10519,2025-01-27,2025-01-29,First Class,CUST-1173,Customer 1173,Corporate,Boston,Massachusetts,East,Technology,Copiers,Xerox WorkCentre 6515,7045.33,8,0.2,74.24
+US-NEW-2025-10453,2025-01-28,2025-02-02,Standard Class,CUST-1090,Customer 1090,Corporate,Philadelphia,Pennsylvania,East,Technology,Phones,Polycom Conference Unit,3442.67,5,0.1,210.31
+US-NEW-2025-10307,2025-01-28,2025-02-02,Standard Class,CUST-1033,Customer 1033,Corporate,Chicago,Illinois,Central,Office Supplies,Binders,Wilson Jones View Binder,892.26,4,0.0,229.88
+US-NEW-2025-10095,2025-01-29,2025-02-03,Standard Class,CUST-1027,Customer 1027,Corporate,Charlotte,North Carolina,South,Office Supplies,Storage,Sterilite Modular File Crate,521.13,3,0.0,146.99
+US-NEW-2025-10490,2025-01-29,2025-01-31,First Class,CUST-1068,Customer 1068,Home Office,Chicago,Illinois,Central,Technology,Phones,Cisco Smart IP Phone,6716.01,6,0.0,1620.11
+US-NEW-2025-10056,2025-01-29,2025-02-01,Second Class,CUST-1099,Customer 1099,Consumer,Minneapolis,Minnesota,Central,Furniture,Furnishings,Deflect-O Chair Mat Pro,2792.65,7,0.1,67.3
+US-NEW-2025-10581,2025-01-30,2025-02-04,Standard Class,CUST-1049,Customer 1049,Consumer,Nashville,Tennessee,South,Technology,Phones,Polycom Conference Unit,7032.05,7,0.1,1156.55
+US-NEW-2025-10598,2025-01-30,2025-02-02,Second Class,CUST-1139,Customer 1139,Corporate,Seattle,Washington,West,Furniture,Furnishings,Eldon Executive Desk Pad,526.64,2,0.3,-77.18
+US-NEW-2025-10553,2025-01-30,2025-02-04,Standard Class,CUST-1063,Customer 1063,Corporate,Philadelphia,Pennsylvania,East,Technology,Machines,HP LaserJet Pro MFP,1018.64,1,0.0,213.16
+US-NEW-2025-10223,2025-01-30,2025-02-04,Standard Class,CUST-1089,Customer 1089,Consumer,Boston,Massachusetts,East,Technology,Phones,Cisco Smart IP Phone,2028.1,5,0.0,321.04
+US-NEW-2025-10305,2025-01-30,2025-02-02,Second Class,CUST-1181,Customer 1181,Corporate,San Francisco,California,West,Office Supplies,Paper,Xerox Multipurpose Paper Case,252.12,3,0.0,66.24
+US-NEW-2025-10230,2025-01-31,2025-02-05,Standard Class,CUST-1109,Customer 1109,Consumer,Boston,Massachusetts,East,Office Supplies,Binders,Fellowes Heavy-Duty Binder,1474.77,8,0.0,347.55
+US-NEW-2025-10061,2025-01-31,2025-02-05,Standard Class,CUST-1159,Customer 1159,Home Office,Boston,Massachusetts,East,Furniture,Furnishings,Deflect-O Chair Mat Pro,1994.2,6,0.3,-275.63
+US-NEW-2025-10329,2025-01-31,2025-02-03,Second Class,CUST-1030,Customer 1030,Consumer,Atlanta,Georgia,South,Furniture,Furnishings,Eldon Executive Desk Pad,2292.01,5,0.4,-456.67
+US-NEW-2025-10593,2025-01-31,2025-02-05,Standard Class,CUST-1216,Customer 1216,Consumer,Newark,New Jersey,East,Office Supplies,Binders,Wilson Jones View Binder,549.0,3,0.1,76.29
+US-NEW-2025-10578,2025-01-31,2025-02-02,First Class,CUST-1064,Customer 1064,Consumer,Houston,Texas,Central,Furniture,Furnishings,Eldon Executive Desk Pad,2079.96,6,0.1,-46.06
+US-NEW-2025-10193,2025-02-01,2025-02-06,Standard Class,CUST-1014,Customer 1014,Consumer,Los Angeles,California,West,Technology,Copiers,Xerox WorkCentre 6515,6206.01,7,0.0,1478.77
+US-NEW-2025-10072,2025-02-01,2025-02-06,Standard Class,CUST-1032,Customer 1032,Corporate,Minneapolis,Minnesota,Central,Office Supplies,Appliances,Keurig Commercial Brewer,1440.74,7,0.1,213.92
+US-NEW-2025-10131,2025-02-01,2025-02-06,Standard Class,CUST-1214,Customer 1214,Consumer,Atlanta,Georgia,South,Technology,Machines,Brother Enterprise Scanner,925.09,1,0.0,134.09
+US-NEW-2025-10123,2025-02-01,2025-02-06,Standard Class,CUST-1011,Customer 1011,Corporate,Dallas,Texas,Central,Office Supplies,Paper,Hammermill Laser Print Ream,47.81,1,0.15,1.61
+US-NEW-2025-10156,2025-02-02,2025-02-07,Standard Class,CUST-1176,Customer 1176,Corporate,Los Angeles,California,West,Furniture,Furnishings,Eldon Executive Desk Pad,2837.66,7,0.4,-675.18
+US-NEW-2025-10019,2025-02-02,2025-02-07,Standard Class,CUST-1188,Customer 1188,Consumer,Dallas,Texas,Central,Furniture,Furnishings,Eldon Executive Desk Pad,2738.65,4,,-123.63
+US-NEW-2025-10242,2025-02-02,2025-02-07,Standard Class,CUST-1151,Customer 1151,Consumer,Seattle,Washington,West,Technology,Accessories,Belkin USB-C Hub Pro,7167.8,7,0.15,984.47
+US-NEW-2025-10145,2025-02-03,2025-02-08,Standard Class,CUST-1217,Customer 1217,Consumer,San Francisco,California,West,Furniture,Furnishings,Eldon Executive Desk Pad,851.42,5,0.1,10.86
+US-NEW-2025-10504,2025-02-03,2025-02-03,Same Day,CUST-1053,Customer 1053,Consumer,Charlotte,North Carolina,South,Office Supplies,Binders,Wilson Jones View Binder,1307.13,8,0.0,235.39
+US-NEW-2025-10403,2025-02-03,2025-02-08,Standard Class,CUST-1204,Customer 1204,Corporate,Atlanta,Georgia,South,Technology,Phones,Polycom Conference Unit,687.79,1,0.0,169.32
+US-NEW-2025-10488,2025-02-03,2025-02-06,Second Class,CUST-1172,Customer 1172,Consumer,Philadelphia,Pennsylvania,East,Technology,Phones,Samsung Galaxy Enterprise,1113.2,1,0.0,232.05
+US-NEW-2025-10214,2025-02-03,2025-02-08,Standard Class,CUST-1144,Customer 1144,Corporate,Chicago,Illinois,Central,Office Supplies,Binders,Wilson Jones View Binder,607.42,4,0.0,124.9
+US-NEW-2025-10069,2025-02-03,2025-02-08,Standard Class,CUST-1044,Customer 1044,Corporate,Denver,Colorado,West,Technology,Copiers,Xerox WorkCentre 6515,4236.1,7,0.0,884.68
+US-NEW-2025-10364,2025-02-03,2025-02-03,Same Day,CUST-1177,Customer 1177,Consumer,Atlanta,Georgia,South,Technology,Copiers,Canon imageRUNNER Advance,6441.4,6,0.1,844.46
+US-NEW-2025-10071,2025-02-04,2025-02-07,Second Class,CUST-1207,Customer 1207,Consumer,Newark,New Jersey,East,Furniture,Chairs,Steelcase Series 1,1266.51,3,0.3,-137.51
+US-NEW-2025-10045,2025-02-05,2025-02-07,First Class,CUST-1145,Customer 1145,Home Office,Denver,Colorado,West,Office Supplies,Storage,Fellowes Bankers Box Pack,1477.3,8,0.0,265.2
+US-NEW-2025-10271,2025-02-05,2025-02-10,Standard Class,CUST-1043,Customer 1043,Consumer,Philadelphia,Pennsylvania,East,Furniture,Tables,Bush Business L-Desk,2113.75,6,0.3,-355.4
+US-NEW-2025-10492,2025-02-06,2025-02-11,Standard Class,CUST-1182,Customer 1182,Consumer,Philadelphia,Pennsylvania,East,Technology,Machines,Brother Enterprise Scanner,1402.19,5,0.2,-2.96
+US-NEW-2025-10147,2025-02-06,2025-02-11,Standard Class,CUST-1071,Customer 1071,Home Office,Los Angeles,California,West,Technology,Copiers,Xerox WorkCentre 6515,561.29,2,0.1,64.34
+US-NEW-2025-10103,2025-02-07,2025-02-12,Standard Class,CUST-1093,Customer 1093,Home Office,New York City,New York,East,Technology,Accessories,Belkin USB-C Hub Pro,1088.52,2,0.1,146.96
+US-NEW-2025-10178,2025-02-07,2025-02-07,Same Day,CUST-1177,Customer 1177,Home Office,Seattle,Washington,West,Office Supplies,Storage,Sterilite Modular File Crate,927.39,7,0.0,167.78
+US-NEW-2025-10506,2025-02-08,2025-02-11,Second Class,CUST-1039,Customer 1039,Corporate,Newark,New Jersey,East,Furniture,Bookcases,O'Sullivan 5-Shelf Unit,731.46,3,0.4,-202.38
+US-NEW-2025-10569,2025-02-09,2025-02-12,Second Class,CUST-1027,Customer 1027,Consumer,Dallas,Texas,Central,Furniture,Bookcases,Sauder Heritage Bookcase,1334.2,7,0.2,-44.77
+US-NEW-2025-10475,2025-02-09,2025-02-14,Standard Class,CUST-1215,Customer 1215,Consumer,Miami,Florida,South,Office Supplies,Appliances,Fellowes Powershred 99Ci,623.98,5,0.2,-12.72
+US-NEW-2025-10235,2025-02-09,2025-02-12,Second Class,CUST-1037,Customer 1037,Consumer,Los Angeles,California,West,Furniture,Furnishings,Deflect-O Chair Mat Pro,1052.43,3,0.3,-148.87
+US-NEW-2025-10074,2025-02-09,2025-02-14,Standard Class,CUST-1047,Customer 1047,Consumer,Nashville,Tennessee,South,Office Supplies,Binders,Wilson Jones View Binder,580.81,3,0.0,142.51
+US-NEW-2025-10190,2025-02-10,2025-02-15,Standard Class,CUST-1101,Customer 1101,Home Office,Seattle,Washington,West,Furniture,Tables,Logitech MX Master Dock,3650.0,5,0.5,-1480.0
+US-NEW-2025-10567,2025-02-10,2025-02-13,Second Class,CUST-1134,Customer 1134,Home Office,Boston,Massachusetts,East,Office Supplies,Storage,Sterilite Modular File Crate,359.15,2,0.2,-7.36
+US-NEW-2025-10007,2025-02-10,2025-02-15,Standard Class,CUST-1175,Customer 1175,Home Office,Houston,Texas,,Office Supplies,Appliances,Keurig Commercial Brewer,203.02,2,0.1,16.56
+US-NEW-2025-10362,2025-02-11,2025-02-16,Standard Class,CUST-1102,Customer 1102,Home Office,Denver,Colorado,West,Furniture,Furnishings,Eldon Executive Desk Pad,1823.93,8,0.2,-193.41
+US-NEW-2025-10070,2025-02-11,2025-02-16,Standard Class,CUST-1214,Customer 1214,Consumer,Atlanta,Georgia,South,Technology,Phones,Polycom Conference Unit,1078.79,1,0.0,207.84
+US-NEW-2025-10441,2025-02-11,2025-02-16,Standard Class,CUST-1159,Customer 1159,Corporate,Philadelphia,Pennsylvania,East,Technology,Phones,Cisco Smart IP Phone,1529.86,3,0.1,201.01
+US-NEW-2025-10285,2025-02-11,2025-02-14,Second Class,CUST-1044,Customer 1044,Home Office,Philadelphia,Pennsylvania,East,Technology,Machines,Epson EcoTank Commercial,2485.52,7,0.0,659.06
+US-NEW-2025-10082,2025-02-12,2025-02-17,Standard Class,CUST-1176,Customer 1176,Consumer,San Francisco,California,West,Office Supplies,Paper,Xerox Multipurpose Paper Case,674.44,8,0.1,72.47
+US-NEW-2025-10437,2025-02-12,2025-02-15,Second Class,CUST-1102,Customer 1102,Consumer,Miami,Florida,South,Technology,Copiers,Canon imageRUNNER Advance,1553.96,6,0.0,379.9
+US-NEW-2025-10093,2025-02-12,2025-02-17,Standard Class,CUST-1122,Customer 1122,Corporate,Charlotte,North Carolina,South,Office Supplies,Appliances,Keurig Commercial Brewer,565.69,4,0.0,92.38
+US-NEW-2025-10008,2025-02-13,2025-02-18,Standard Class,CUST-1120,Customer 1120,Corporate,New York City,New York,East,Office Supplies,Binders,Fellowes Heavy-Duty Binder,636.51,7,0.0,68.91
+US-NEW-2025-10117,2025-02-13,2025-02-16,Second Class,CUST-1021,Customer 1021,Home Office,Miami,Florida,South,Technology,Machines,Epson EcoTank Commercial,996.79,3,0.15,98.01
+US-NEW-2025-10254,2025-02-13,2025-02-18,Standard Class,CUST-1151,Customer 1151,Consumer,Denver,Colorado,West,Technology,Copiers,Xerox WorkCentre 6515,1375.23,2,0.0,295.58
+US-NEW-2025-10367,2025-02-13,2025-02-18,Standard Class,CUST-1164,Customer 1164,Corporate,Seattle,Washington,West,Office Supplies,Appliances,Fellowes Powershred 99Ci,276.48,3,0.0,57.44
+US-NEW-2025-10148,2025-02-13,2025-02-18,Standard Class,CUST-1169,Customer 1169,Corporate,San Francisco,California,West,Furniture,Chairs,Herman Miller Sayl Chair,299.04,1,0.3,-37.23
+US-NEW-2025-10579,2025-02-13,2025-02-18,Standard Class,CUST-1133,Customer 1133,Home Office,Minneapolis,Minnesota,Central,Technology,Accessories,Belkin USB-C Hub Pro,8927.22,8,0.1,1079.81
+US-NEW-2025-10521,2025-02-14,2025-02-19,Standard Class,CUST-1079,Customer 1079,Corporate,Boston,Massachusetts,East,Office Supplies,Paper,Xerox Multipurpose Paper Case,467.91,6,0.0,58.86
+US-NEW-2025-10258,2025-02-14,2025-02-17,Second Class,CUST-1166,Customer 1166,Consumer,Boston,Massachusetts,East,Office Supplies,Storage,Fellowes Bankers Box Pack,399.71,2,0.0,72.67
+US-NEW-2025-10549,2025-02-15,2025-02-15,Same Day,CUST-1132,Customer 1132,Consumer,San Francisco,California,West,Furniture,Furnishings,Eldon Executive Desk Pad,4357.26,8,0.3,-485.37
+US-NEW-2025-10539,2025-02-15,2025-02-17,First Class,CUST-1217,Customer 1217,Consumer,Boston,Massachusetts,East,Furniture,Tables,Safco Conference Table 8ft,3529.55,6,0.2,-429.73
+US-NEW-2025-10430,2025-02-15,2025-02-18,Second Class,CUST-1040,Customer 1040,Corporate,New York City,New York,East,Furniture,Bookcases,Sauder Heritage Bookcase,1533.09,3,0.2,-206.69
+US-NEW-2025-10004,2025-02-15,2025-02-18,Second Class,CUST-1079,Customer 1079,Consumer,Newark,New Jersey,East,Office Supplies,Binders,Fellowes Heavy-Duty Binder,37.4,1,0.15,3.86
+US-NEW-2025-10004,2025-02-15,2025-02-18,Second Class,CUST-1079,Customer 1079,Consumer,Newark,New Jersey,East,Office Supplies,Binders,Fellowes Heavy-Duty Binder,37.4,1,0.15,3.86
+US-NEW-2025-10215,2025-02-16,2025-02-18,First Class,CUST-1179,Customer 1179,Home Office,Dallas,Texas,Central,Furniture,Chairs,HON Ignition Ergonomic Chair,1182.33,2,0.1,80.78
+US-NEW-2025-10562,2025-02-17,2025-02-22,Standard Class,CUST-1063,Customer 1063,Consumer,Seattle,Washington,West,Technology,Machines,Brother Enterprise Scanner,5342.24,7,0.0,1270.17
+US-NEW-2025-10176,2025-02-17,2025-02-19,First Class,CUST-1160,Customer 1160,Corporate,Charlotte,North Carolina,South,Technology,Machines,Brother Enterprise Scanner,2474.04,3,0.1,325.67
+US-NEW-2025-10485,2025-02-17,2025-02-22,Standard Class,CUST-1122,Customer 1122,Consumer,Newark,New Jersey,East,Technology,Phones,Polycom Conference Unit,1999.09,3,0.1,328.99
+US-NEW-2025-10298,2025-02-17,2025-02-17,Same Day,CUST-1154,Customer 1154,Consumer,Philadelphia,Pennsylvania,East,Technology,Copiers,Canon imageRUNNER Advance,4193.54,7,0.0,828.25
+US-NEW-2025-10272,2025-02-17,2025-02-22,Standard Class,CUST-1096,Customer 1096,Consumer,New York City,New York,East,Furniture,Furnishings,Deflect-O Chair Mat Pro,831.28,4,0.4,-160.63
+US-NEW-2025-10200,2025-02-18,2025-02-23,Standard Class,CUST-1178,Customer 1178,Home Office,Charlotte,North Carolina,South,Technology,Machines,Epson EcoTank Commercial,5428.63,5,0.0,1257.35
+US-NEW-2025-10417,2025-02-18,2025-02-23,Standard Class,CUST-1133,Customer 1133,Consumer,San Francisco,California,West,Furniture,Bookcases,O'Sullivan 5-Shelf Unit,3895.99,6,0.1,71.18
+US-NEW-2025-10081,2025-02-18,2025-02-20,First Class,CUST-1101,Customer 1101,Consumer,New York City,New York,East,Office Supplies,Appliances,Keurig Commercial Brewer,1471.6,7,0.0,238.45
+US-NEW-2025-10381,2025-02-18,2025-02-20,First Class,CUST-1075,Customer 1075,Consumer,Los Angeles,California,West,Office Supplies,Binders,Wilson Jones View Binder,693.86,5,0.0,118.95
+US-NEW-2025-10164,2025-02-19,2025-02-24,Standard Class,CUST-1007,Customer 1007,Home Office,Miami,Florida,South,Furniture,Chairs,Steelcase Series 1,2973.67,6,0.2,-315.82
+US-NEW-2025-10289,2025-02-19,2025-02-21,First Class,CUST-1130,Customer 1130,Home Office,Philadelphia,Pennsylvania,East,Technology,Accessories,Belkin USB-C Hub Pro,4530.08,5,0.0,1015.16
+US-NEW-2025-10310,2025-02-19,2025-02-22,Second Class,CUST-1107,Customer 1107,Consumer,Atlanta,Georgia,South,Technology,Phones,Samsung Galaxy Enterprise,892.1,3,0.0,206.16
+US-NEW-2025-10291,2025-02-20,2025-02-25,Standard Class,CUST-1141,Customer 1141,Corporate,San Francisco,California,West,Technology,Accessories,SanDisk Extreme SSD 2TB,4586.68,4,0.0,1063.13
+US-NEW-2025-10261,2025-02-20,2025-02-25,Standard Class,CUST-1163,Customer 1163,Home Office,Atlanta,Georgia,South,Office Supplies,Storage,Fellowes Bankers Box Pack,359.81,4,0.0,68.73
+US-NEW-2025-10518,2025-02-20,2025-02-23,Second Class,CUST-1106,Customer 1106,Home Office,Denver,Colorado,West,Technology,Machines,HP LaserJet Pro MFP,8312.95,7,0.0,2264.5
+US-NEW-2025-10209,2025-02-20,2025-02-25,Standard Class,CUST-1206,Customer 1206,Consumer,Boston,Massachusetts,East,Technology,Accessories,Belkin USB-C Hub Pro,5937.27,8,0.2,154.3
+US-NEW-2025-10469,2025-02-20,2025-02-23,Second Class,CUST-1132,Customer 1132,Corporate,Chicago,Illinois,Central,Technology,Copiers,Xerox WorkCentre 6515,313.17,1,0.0,69.05
+US-NEW-2025-10474,2025-02-21,2025-02-26,Standard Class,CUST-1055,Customer 1055,Consumer,Los Angeles,California,West,Furniture,Chairs,Steelcase Series 1,1253.96,5,0.3,-197.23
+US-NEW-2025-10408,2025-02-21,2025-02-26,Standard Class,CUST-1117,Customer 1117,Consumer,Nashville,Tennessee,South,Furniture,Chairs,Herman Miller Sayl Chair,1279.55,7,0.4,-317.57
+US-NEW-2025-10439,2025-02-21,2025-02-26,Standard Class,CUST-1054,Customer 1054,Consumer,Seattle,Washington,West,Technology,Machines,Epson EcoTank Commercial,1664.72,3,0.15,148.34
+US-NEW-2025-10468,2025-02-21,2025-02-26,Standard Class,CUST-1049,Customer 1049,Corporate,Philadelphia,Pennsylvania,East,Office Supplies,Paper,Hammermill Laser Print Ream,1207.16,6,0.0,166.6
+US-NEW-2025-10585,2025-02-21,2025-02-23,First Class,CUST-1121,Customer 1121,Corporate,New York City,New York,East,Office Supplies,Binders,Fellowes Heavy-Duty Binder,1005.09,5,0.0,180.12
+US-NEW-2025-10415,2025-02-21,2025-02-24,Second Class,CUST-1167,Customer 1167,Consumer,Houston,Texas,Central,Technology,Machines,HP LaserJet Pro MFP,4691.16,4,0.0,860.47
+US-NEW-2025-10457,2025-02-21,2025-02-24,Second Class,CUST-1011,Customer 1011,Consumer,Minneapolis,Minnesota,Central,Technology,Copiers,Canon imageRUNNER Advance,2313.58,3,0.0,436.97
+US-NEW-2025-10204,2025-02-22,2025-02-25,Second Class,CUST-1040,Customer 1040,Consumer,Seattle,Washington,West,Office Supplies,Paper,Xerox Multipurpose Paper Case,376.06,7,0.0,75.66
+US-NEW-2025-10089,2025-02-22,2025-02-25,Second Class,CUST-1078,Customer 1078,Consumer,Los Angeles,California,West,Office Supplies,Storage,Fellowes Bankers Box Pack,796.15,5,0.1,100.93
+US-NEW-2025-10515,2025-02-23,2025-02-28,Standard Class,CUST-1219,Customer 1219,Home Office,Philadelphia,Pennsylvania,East,Technology,Copiers,Xerox WorkCentre 6515,2951.33,3,0.1,260.9
+US-NEW-2025-10378,2025-02-23,2025-02-28,Standard Class,CUST-1183,Customer 1183,Home Office,Philadelphia,Pennsylvania,East,Office Supplies,Binders,Wilson Jones View Binder,556.75,4,0.0,83.7
+US-NEW-2025-10143,2025-02-23,2025-02-26,Second Class,CUST-1214,Customer 1214,Corporate,Charlotte,North Carolina,South,Furniture,Furnishings,Deflect-O Chair Mat Pro,3367.53,8,0.1,113.54
+US-NEW-2025-10013,2025-02-23,2025-02-28,Standard Class,CUST-1191,Customer 1191,Consumer,Atlanta,Georgia,South,Furniture,Bookcases,Sauder Heritage Bookcase,104.85,1,0.4,-19.89
+US-NEW-2025-10225,2025-02-23,2025-02-28,Standard Class,CUST-1051,Customer 1051,Consumer,Charlotte,North Carolina,South,Furniture,Tables,Bretford Training Desk,578.07,1,0.2,-61.37
+US-NEW-2025-10297,2025-02-24,2025-03-01,Standard Class,CUST-1080,Customer 1080,Corporate,Charlotte,North Carolina,South,Technology,Accessories,SanDisk Extreme SSD 2TB,3752.05,4,0.0,876.02
+US-NEW-2025-10060,2025-02-24,2025-03-01,Standard Class,CUST-1102,Customer 1102,Consumer,Dallas,Texas,Central,Office Supplies,Appliances,Fellowes Powershred 99Ci,650.83,8,0.0,107.42
+US-NEW-2025-10034,2025-02-24,2025-02-26,First Class,CUST-1020,Customer 1020,Home Office,Chicago,Illinois,Central,Office Supplies,Storage,Sterilite Modular File Crate,1152.59,6,0.0,262.46
+US-NEW-2025-10494,2025-02-25,2025-02-27,First Class,CUST-1113,Customer 1113,Consumer,Chicago,Illinois,Central,Furniture,Furnishings,Deflect-O Chair Mat Pro,1505.24,4,0.4,-320.22
+US-NEW-2025-10513,2025-02-25,2025-02-28,Second Class,CUST-1218,Customer 1218,Consumer,Chicago,Illinois,Central,Office Supplies,Binders,Wilson Jones View Binder,458.84,3,0.1,61.01
+US-NEW-2025-10263,2025-02-25,2025-03-02,Standard Class,CUST-1119,Customer 1119,Home Office,Los Angeles,California,West,Office Supplies,Binders,Fellowes Heavy-Duty Binder,355.46,3,0.3,-22.36
+US-NEW-2025-10374,2025-02-26,2025-03-01,Second Class,CUST-1107,Customer 1107,Consumer,Philadelphia,Pennsylvania,East,Technology,Accessories,SanDisk Extreme SSD 2TB,757.08,1,0.0,157.93
+US-NEW-2025-10597,2025-02-26,2025-03-03,Standard Class,CUST-1017,Customer 1017,Consumer,Miami,Florida,South,Office Supplies,Binders,Wilson Jones View Binder,206.65,1,0.0,40.63
+US-NEW-2025-10149,2025-02-26,2025-03-03,Standard Class,CUST-1155,Customer 1155,Consumer,Philadelphia,Pennsylvania,East,Technology,Phones,Cisco Smart IP Phone,1926.21,3,0.0,409.62
+US-NEW-2025-10334,2025-02-26,2025-03-03,Standard Class,CUST-1200,Customer 1200,Consumer,Atlanta,Georgia,South,Office Supplies,Storage,Sterilite Modular File Crate,1003.84,8,0.0,170.48
+US-NEW-2025-10269,2025-02-26,2025-02-28,First Class,CUST-1200,Customer 1200,Consumer,Minneapolis,Minnesota,Central,Office Supplies,Appliances,Keurig Commercial Brewer,286.33,5,0.1,34.07
+US-NEW-2025-10591,2025-02-26,2025-03-01,Second Class,CUST-1035,Customer 1035,Corporate,Los Angeles,California,West,Technology,Phones,Samsung Galaxy Enterprise,8160.24,8,0.0,1930.74
+US-NEW-2025-10165,2025-02-26,2025-03-03,Standard Class,CUST-1131,Customer 1131,Corporate,Seattle,Washington,West,Office Supplies,Appliances,Keurig Commercial Brewer,1121.98,6,0.0,199.28
+US-NEW-2025-10182,2025-02-27,2025-03-04,Standard Class,CUST-1113,Customer 1113,Home Office,Atlanta,Georgia,South,Office Supplies,Storage,Fellowes Bankers Box Pack,876.15,7,0.3,-32.76
+US-NEW-2025-10424,2025-02-27,2025-03-04,Standard Class,CUST-1183,Customer 1183,Corporate,Los Angeles,California,West,Office Supplies,Appliances,Keurig Commercial Brewer,140.79,1,0.0,22.38
+US-NEW-2025-10586,2025-02-27,2025-03-01,First Class,CUST-1179,Customer 1179,Consumer,Chicago,Illinois,Central,Furniture,Bookcases,Sauder Heritage Bookcase,2416.97,8,0.1,133.19
+US-NEW-2025-10233,2025-02-28,2025-03-03,Second Class,CUST-1168,Customer 1168,Consumer,Minneapolis,Minnesota,Central,Furniture,Furnishings,Eldon Executive Desk Pad,2151.54,4,0.3,-481.72
+US-NEW-2025-10386,2025-03-01,2025-03-04,Second Class,CUST-1116,Customer 1116,Consumer,Denver,Colorado,West,Office Supplies,Binders,Wilson Jones View Binder,187.63,3,0.0,20.73
+US-NEW-2025-10571,2025-03-01,2025-03-03,First Class,CUST-1078,Customer 1078,Consumer,Dallas,Texas,Central,Office Supplies,Appliances,Fellowes Powershred 99Ci,463.62,6,0.0,85.14
+US-NEW-2025-10037,2025-03-01,2025-03-04,Second Class,CUST-1020,Customer 1020,Consumer,Newark,New Jersey,East,Technology,Phones,Cisco Smart IP Phone,4851.34,5,0.0,841.99
+US-NEW-2025-10073,2025-03-01,2025-03-06,Standard Class,CUST-1134,Customer 1134,Consumer,Seattle,Washington,West,Office Supplies,Storage,Sterilite Modular File Crate,68.77,3,0.2,-1.03
+US-NEW-2025-10163,2025-03-01,2025-03-04,Second Class,CUST-1161,Customer 1161,Corporate,Houston,Texas,Central,Office Supplies,Binders,Fellowes Heavy-Duty Binder,77.61,2,0.3,-6.49
+US-NEW-2025-10434,2025-03-01,2025-03-04,Second Class,CUST-1171,Customer 1171,Corporate,San Francisco,California,West,Furniture,Bookcases,Sauder Heritage Bookcase,586.66,1,0.1,38.07
+US-NEW-2025-10425,2025-03-01,2025-03-04,Second Class,CUST-1075,Customer 1075,Consumer,Denver,Colorado,West,Furniture,Furnishings,Eldon Executive Desk Pad,1522.86,3,0.4,-366.93
+US-NEW-2025-10407,2025-03-01,2025-03-06,Standard Class,CUST-1177,Customer 1177,Consumer,Chicago,Illinois,Central,Technology,Phones,Cisco Smart IP Phone,5386.09,7,0.0,1622.94
+US-NEW-2025-10253,2025-03-01,2025-03-01,Same Day,CUST-1075,Customer 1075,Corporate,Dallas,Texas,Central,Office Supplies,Paper,Xerox Multipurpose Paper Case,27.82,1,0.15,0.03
+US-NEW-2025-10456,2025-03-02,2025-03-07,Standard Class,CUST-1140,Customer 1140,Corporate,Seattle,Washington,West,Office Supplies,Paper,Hammermill Laser Print Ream,1746.66,8,0.0,316.45
+US-NEW-2025-10015,2025-03-02,2025-03-07,Standard Class,CUST-1122,Customer 1122,Corporate,Los Angeles,California,West,Office Supplies,Paper,Hammermill Laser Print Ream,1172.68,7,0.0,169.06
+US-NEW-2025-10313,2025-03-02,2025-03-05,Second Class,CUST-1046,Customer 1046,Corporate,San Francisco,California,West,Office Supplies,Storage,Fellowes Bankers Box Pack,60.6,1,0.0,13.13
+US-NEW-2025-10288,2025-03-03,2025-03-08,Standard Class,CUST-1132,Customer 1132,Consumer,Nashville,Tennessee,South,Office Supplies,Storage,Fellowes Bankers Box Pack,89.58,1,0.1,7.45
+US-NEW-2025-10393,2025-03-03,2025-03-06,Second Class,CUST-1057,Customer 1057,Home Office,Dallas,Texas,Central,Office Supplies,Storage,Fellowes Bankers Box Pack,1190.13,7,0.0,245.26
+US-NEW-2025-10106,2025-03-04,2025-03-09,Standard Class,CUST-1110,Customer 1110,Corporate,Seattle,Washington,West,Technology,Copiers,Xerox WorkCentre 6515,5586.7,5,0.0,1191.68
+US-NEW-2025-10099,2025-03-05,2025-03-10,Standard Class,CUST-1178,Customer 1178,Consumer,Atlanta,Georgia,South,Technology,Copiers,Canon imageRUNNER Advance,1947.09,2,0.0,449.86
+US-NEW-2025-10520,2025-03-05,2025-03-10,Standard Class,CUST-1205,Customer 1205,Home Office,Los Angeles,California,West,Technology,Accessories,Logitech MX Master Dock,1368.09,2,0.0,300.55
+US-NEW-2025-10077,2025-03-05,2025-03-08,Second Class,CUST-1183,Customer 1183,Consumer,Philadelphia,Pennsylvania,East,Furniture,Tables,Bretford Training Desk,2839.77,5,0.2,-240.62
+US-NEW-2025-10256,2025-03-05,2025-03-10,Standard Class,CUST-1057,Customer 1057,Home Office,Seattle,Washington,West,Office Supplies,Binders,Wilson Jones View Binder,591.62,8,0.0,93.24
+US-NEW-2025-10332,2025-03-05,2025-03-07,First Class,CUST-1041,Customer 1041,Consumer,San Francisco,California,West,Technology,Copiers,Xerox WorkCentre 6515,1113.56,1,0.0,278.04
+US-NEW-2025-10497,2025-03-05,2025-03-05,Same Day,CUST-1090,Customer 1090,Corporate,Newark,New Jersey,East,Technology,Accessories,Logitech MX Master Dock,4840.81,8,0.1,502.48
+US-NEW-2025-10161,2025-03-06,2025-03-09,Second Class,CUST-1149,Customer 1149,Consumer,Seattle,Washington,West,Furniture,Chairs,HON Ignition Ergonomic Chair,1016.25,4,0.2,-28.75
+US-NEW-2025-10079,2025-03-06,2025-03-09,Second Class,CUST-1084,Customer 1084,Consumer,Houston,Texas,Central,Office Supplies,Storage,Sterilite Modular File Crate,583.19,6,0.1,90.46
+US-NEW-2025-10387,2025-03-06,2025-03-08,First Class,CUST-1081,Customer 1081,Consumer,San Francisco,California,West,Technology,Phones,Cisco Smart IP Phone,7577.16,8,0.0,1332.01
+US-NEW-2025-10447,2025-03-07,2025-03-12,Standard Class,CUST-1046,Customer 1046,Consumer,Atlanta,Georgia,South,Furniture,Furnishings,Eldon Executive Desk Pad,3165.28,6,0.3,-379.94
+US-NEW-2025-10314,2025-03-07,2025-03-12,Standard Class,CUST-1100,Customer 1100,Consumer,Newark,New Jersey,East,Office Supplies,Paper,Hammermill Laser Print Ream,471.99,3,0.1,42.29
+US-NEW-2025-10308,2025-03-07,2025-03-07,Same Day,CUST-1122,Customer 1122,Corporate,Philadelphia,Pennsylvania,East,Furniture,Furnishings,Deflect-O Chair Mat Pro,899.41,3,0.4,-265.42
+US-NEW-2025-10405,2025-03-08,2025-03-10,First Class,CUST-1145,Customer 1145,Corporate,Denver,Colorado,West,Technology,Machines,HP LaserJet Pro MFP,7089.99,7,0.0,1521.28
+US-NEW-2025-10090,2025-03-08,2025-03-10,First Class,CUST-1198,Customer 1198,Consumer,New York City,New York,East,Office Supplies,Storage,Sterilite Modular File Crate,352.2,4,0.2,28.28
+US-NEW-2025-10155,2025-03-08,2025-03-11,Second Class,CUST-1215,Customer 1215,Consumer,Seattle,Washington,West,Technology,Machines,Brother Enterprise Scanner,1599.58,2,0.0,348.66
+US-NEW-2025-10599,2025-03-08,2025-03-13,Standard Class,CUST-1175,Customer 1175,Corporate,Seattle,Washington,West,Office Supplies,Storage,Fellowes Bankers Box Pack,202.45,2,0.0,38.88
+US-NEW-2025-10429,2025-03-08,2025-03-13,Standard Class,CUST-1192,Customer 1192,Consumer,Los Angeles,California,West,Office Supplies,Binders,Fellowes Heavy-Duty Binder,696.2,5,0.2,-8.72
+US-NEW-2025-10423,2025-03-08,2025-03-11,Second Class,CUST-1098,Customer 1098,Consumer,New York City,New York,East,Furniture,Chairs,HON Ignition Ergonomic Chair,2934.27,5,0.3,-432.17
+US-NEW-2025-10596,2025-03-09,2025-03-14,Standard Class,CUST-1156,Customer 1156,Consumer,Charlotte,North Carolina,South,Furniture,Chairs,Herman Miller Sayl Chair,1497.58,3,0.3,-219.74
+US-NEW-2025-10533,2025-03-09,2025-03-12,Second Class,CUST-1010,Customer 1010,Home Office,Charlotte,North Carolina,South,Office Supplies,Appliances,Keurig Commercial Brewer,547.41,5,0.1,53.53
+US-NEW-2025-10211,2025-03-09,2025-03-12,Second Class,CUST-1086,Customer 1086,Corporate,New York City,New York,East,Office Supplies,Binders,Wilson Jones View Binder,165.97,2,0.0,19.89
+US-NEW-2025-10202,2025-03-10,2025-03-15,Standard Class,CUST-1044,Customer 1044,Corporate,Seattle,Washington,West,Office Supplies,Appliances,Fellowes Powershred 99Ci,565.93,3,0.0,132.09
+US-NEW-2025-10195,2025-03-10,2025-03-15,Standard Class,CUST-1078,Customer 1078,Consumer,Chicago,Illinois,Central,Technology,Phones,Cisco Smart IP Phone,1262.62,4,0.0,253.4
+US-NEW-2025-10368,2025-03-11,2025-03-14,Second Class,CUST-1208,Customer 1208,Consumer,Seattle,Washington,West,Office Supplies,Binders,Fellowes Heavy-Duty Binder,140.11,2,0.3,-16.87
+US-NEW-2025-10290,2025-03-11,2025-03-16,Standard Class,CUST-1039,Customer 1039,Consumer,Houston,Texas,Central,Office Supplies,Appliances,Keurig Commercial Brewer,412.92,6,0.1,55.91
+US-NEW-2025-10476,2025-03-11,2025-03-11,Same Day,CUST-1047,Customer 1047,Home Office,Denver,Colorado,West,Office Supplies,Binders,Fellowes Heavy-Duty Binder,516.87,3,0.0,97.48
+US-NEW-2025-10471,2025-03-12,2025-03-17,Standard Class,CUST-1167,Customer 1167,Consumer,Dallas,Texas,Central,Technology,Accessories,Belkin USB-C Hub Pro,596.14,2,0.0,125.27
+US-NEW-2025-10450,2025-03-12,2025-03-15,Second Class,CUST-1186,Customer 1186,Consumer,Newark,New Jersey,East,Technology,Copiers,Canon imageRUNNER Advance,4881.15,6,0.0,938.12
+US-NEW-2025-10203,2025-03-12,2025-03-15,Second Class,CUST-1061,Customer 1061,Consumer,Denver,Colorado,West,Technology,Copiers,Xerox WorkCentre 6515,1516.01,4,0.2,67.86
+US-NEW-2025-10283,2025-03-12,2025-03-15,Second Class,CUST-1004,Customer 1004,Home Office,Boston,Massachusetts,East,Technology,Accessories,Belkin USB-C Hub Pro,531.65,2,0.1,58.49
+US-NEW-2025-10523,2025-03-12,2025-03-15,Second Class,CUST-1005,Customer 1005,Consumer,Seattle,Washington,West,Furniture,Furnishings,Eldon Executive Desk Pad,457.56,1,0.1,3.53
+US-NEW-2025-10399,2025-03-12,2025-03-17,Standard Class,CUST-1035,Customer 1035,Corporate,San Francisco,California,West,Office Supplies,Binders,Wilson Jones View Binder,606.84,8,0.2,7.19
+US-NEW-2025-10240,2025-03-14,2025-03-19,Standard Class,CUST-1111,Customer 1111,Corporate,Denver,Colorado,West,Technology,Copiers,Canon imageRUNNER Advance,2397.52,3,0.0,456.71
+US-NEW-2025-10157,2025-03-14,2025-03-19,Standard Class,CUST-1107,Customer 1107,Corporate,Philadelphia,Pennsylvania,East,Technology,Machines,HP LaserJet Pro MFP,3499.63,5,0.0,671.71
+US-NEW-2025-10245,2025-03-15,2025-03-15,Same Day,CUST-1043,Customer 1043,Consumer,Dallas,Texas,Central,Office Supplies,Paper,Hammermill Laser Print Ream,252.67,7,0.0,34.46
+US-NEW-2025-10212,2025-03-15,2025-03-20,Standard Class,CUST-1026,Customer 1026,Home Office,Philadelphia,Pennsylvania,East,Furniture,Furnishings,Eldon Executive Desk Pad,1121.27,2,0.2,-111.34
+US-NEW-2025-10572,2025-03-16,2025-03-21,Standard Class,CUST-1053,Customer 1053,Corporate,Newark,New Jersey,East,Office Supplies,Appliances,Keurig Commercial Brewer,446.8,4,0.0,94.3
+US-NEW-2025-10344,2025-03-16,2025-03-18,First Class,CUST-1038,Customer 1038,Corporate,Atlanta,Georgia,South,Furniture,Bookcases,Sauder Heritage Bookcase,618.62,2,0.3,-95.81
+US-NEW-2025-10552,2025-03-16,2025-03-19,Second Class,CUST-1102,Customer 1102,Home Office,Los Angeles,California,West,Office Supplies,Paper,Hammermill Laser Print Ream,444.87,8,0.1,29.55
+US-NEW-2025-10500,2025-03-16,2025-03-16,Same Day,CUST-1064,Customer 1064,Home Office,Charlotte,North Carolina,South,Office Supplies,Binders,Wilson Jones View Binder,152.69,5,0.15,-1.24
+US-NEW-2025-10241,2025-03-17,2025-03-20,Second Class,CUST-1172,Customer 1172,Home Office,Boston,Massachusetts,East,Office Supplies,Paper,Hammermill Laser Print Ream,236.86,3,0.0,62.63
+US-NEW-2025-10277,2025-03-17,2025-03-22,Standard Class,CUST-1192,Customer 1192,Consumer,San Francisco,California,West,Office Supplies,Storage,Sterilite Modular File Crate,806.7,7,0.0,118.03
+US-NEW-2025-10295,2025-03-17,2025-03-19,First Class,CUST-1175,Customer 1175,Corporate,Philadelphia,Pennsylvania,East,Office Supplies,Appliances,Keurig Commercial Brewer,1190.79,7,0.2,82.88
+US-NEW-2025-10551,2025-03-17,2025-03-17,Same Day,CUST-1135,Customer 1135,Home Office,Nashville,Tennessee,South,Furniture,Tables,Bush Business L-Desk,1329.13,3,0.2,-53.12
+US-NEW-2025-10420,2025-03-18,2025-03-21,Second Class,CUST-1203,Customer 1203,Corporate,Denver,Colorado,West,Office Supplies,Paper,Xerox Multipurpose Paper Case,542.19,4,0.2,-15.82
+US-NEW-2025-10516,2025-03-18,2025-03-21,Second Class,CUST-1142,Customer 1142,Consumer,Los Angeles,California,West,Technology,Phones,Polycom Conference Unit,4475.48,7,0.0,674.77
+US-NEW-2025-10316,2025-03-18,2025-03-23,Standard Class,CUST-1054,Customer 1054,Consumer,Miami,Florida,South,Technology,Machines,HP LaserJet Pro MFP,4293.76,6,0.0,766.87
+US-NEW-2025-10064,2025-03-18,2025-03-23,Standard Class,CUST-1099,Customer 1099,Consumer,Houston,Texas,Central,Furniture,Furnishings,Deflect-O Chair Mat Pro,3143.89,7,0.3,-407.64
+US-NEW-2025-10142,2025-03-18,2025-03-23,Standard Class,CUST-1004,Customer 1004,Corporate,Dallas,Texas,Central,Office Supplies,Paper,Hammermill Laser Print Ream,84.09,3,0.0,16.62
+US-NEW-2025-10557,2025-03-18,2025-03-23,Standard Class,CUST-1105,Customer 1105,Corporate,Dallas,Texas,Central,Furniture,Furnishings,Eldon Executive Desk Pad,953.69,6,0.3,-134.84
+US-NEW-2025-10524,2025-03-19,2025-03-24,Standard Class,CUST-1007,Customer 1007,Consumer,Atlanta,Georgia,South,Office Supplies,Binders,Fellowes Heavy-Duty Binder,788.71,4,0.0,115.79
+US-NEW-2025-10517,2025-03-19,2025-03-24,Standard Class,CUST-1191,Customer 1191,Consumer,Minneapolis,Minnesota,Central,Office Supplies,Binders,Fellowes Heavy-Duty Binder,566.42,3,0.0,114.86
+US-NEW-2025-10396,2025-03-19,2025-03-24,Standard Class,CUST-1191,Customer 1191,Consumer,Philadelphia,Pennsylvania,East,Technology,Copiers,Canon imageRUNNER Advance,1629.45,2,0.0,364.38
+US-NEW-2025-10048,2025-03-20,2025-03-22,First Class,CUST-1064,Customer 1064,Home Office,Los Angeles,California,West,Office Supplies,Binders,Wilson Jones View Binder,392.54,2,0.15,28.36
+US-NEW-2025-10445,2025-03-20,2025-03-20,Same Day,CUST-1042,Customer 1042,Consumer,Denver,Colorado,West,Technology,Accessories,Logitech MX Master Dock,2284.54,7,0.0,523.58
+US-NEW-2025-10187,2025-03-20,2025-03-22,First Class,CUST-1155,Customer 1155,Consumer,Houston,Texas,Central,Technology,Machines,Epson EcoTank Commercial,932.44,1,0.0,223.3
+US-NEW-2025-10342,2025-03-20,2025-03-22,First Class,CUST-1204,Customer 1204,Consumer,Newark,New Jersey,East,Furniture,Tables,Bretford Training Desk,645.43,3,0.3,-118.6
+US-NEW-2025-10175,2025-03-21,2025-03-26,Standard Class,CUST-1169,Customer 1169,Corporate,Dallas,Texas,Central,Furniture,Tables,Safco Conference Table 8ft,2227.28,8,0.1,-36.4
+US-NEW-2025-10150,2025-03-21,2025-03-26,Standard Class,CUST-1066,Customer 1066,Consumer,Chicago,Illinois,Central,Technology,Accessories,Logitech MX Master Dock,4393.07,7,0.0,923.64
+US-NEW-2025-10021,2025-03-21,2025-03-21,Same Day,CUST-1151,Customer 1151,Consumer,San Francisco,California,West,Office Supplies,Storage,Fellowes Bankers Box Pack,137.3,2,0.0,29.31
+US-NEW-2025-10503,2025-03-22,2025-03-25,Second Class,CUST-1068,Customer 1068,Consumer,Boston,Massachusetts,East,Office Supplies,Paper,Hammermill Laser Print Ream,318.16,6,0.0,57.36
+US-NEW-2025-10133,2025-03-22,2025-03-27,Standard Class,CUST-1136,Customer 1136,Corporate,New York City,New York,East,Technology,Copiers,Canon imageRUNNER Advance,5174.67,6,0.0,1234.39
+US-NEW-2025-10530,2025-03-22,2025-03-25,Second Class,CUST-1100,Customer 1100,Corporate,Denver,Colorado,West,Furniture,Tables,Safco Conference Table 8ft,3275.48,5,0.2,-300.76
+US-NEW-2025-10385,2025-03-22,2025-03-27,Standard Class,CUST-1010,Customer 1010,Corporate,Minneapolis,Minnesota,Central,Furniture,Furnishings,Eldon Executive Desk Pad,198.14,1,0.2,6.83
+US-NEW-2025-10065,2025-03-23,2025-03-28,Standard Class,CUST-1104,Customer 1104,Consumer,Houston,Texas,Central,Technology,Phones,Cisco Smart IP Phone,2519.98,4,0.0,467.5
+US-NEW-2025-10482,2025-03-23,2025-03-26,Second Class,CUST-1084,Customer 1084,Corporate,Seattle,Washington,West,Office Supplies,Binders,Fellowes Heavy-Duty Binder,498.61,4,0.0,79.08
+US-NEW-2025-10128,2025-03-23,2025-03-28,Standard Class,CUST-1209,Customer 1209,Home Office,Denver,Colorado,West,Office Supplies,Binders,Wilson Jones View Binder,258.87,3,0.3,-28.09
+US-NEW-2025-10130,2025-03-24,2025-03-29,Standard Class,CUST-1168,Customer 1168,Home Office,Minneapolis,Minnesota,Central,Technology,Phones,Cisco Smart IP Phone,645.73,2,0.0,112.29
+US-NEW-2025-10449,2025-03-24,2025-03-29,Standard Class,CUST-1184,Customer 1184,Corporate,Minneapolis,Minnesota,Central,Furniture,Chairs,Herman Miller Sayl Chair,1920.08,4,0.4,-475.35
+US-NEW-2025-10458,2025-03-24,2025-03-26,First Class,CUST-1048,Customer 1048,Corporate,Seattle,Washington,West,Office Supplies,Binders,Wilson Jones View Binder,210.42,1,0.0,43.62
+US-NEW-2025-10022,2025-03-24,2025-03-26,First Class,CUST-1142,Customer 1142,Consumer,Philadelphia,Pennsylvania,East,Technology,Phones,Polycom Conference Unit,2481.61,3,0.0,516.43
+US-NEW-2025-10592,2025-03-24,2025-03-29,Standard Class,CUST-1100,Customer 1100,Home Office,Dallas,Texas,Central,Furniture,Bookcases,Sauder Heritage Bookcase,1704.96,8,0.2,-152.77
+US-NEW-2025-10059,2025-03-24,2025-03-29,Standard Class,CUST-1176,Customer 1176,Consumer,Seattle,Washington,West,Furniture,Bookcases,O'Sullivan 5-Shelf Unit,620.11,1,0.1,2.97
+US-NEW-2025-10024,2025-03-24,2025-03-26,First Class,CUST-1198,Customer 1198,Corporate,Minneapolis,Minnesota,Central,Furniture,Furnishings,Deflect-O Chair Mat Pro,1870.63,5,0.4,-399.4
+US-NEW-2025-10134,2025-03-24,2025-03-27,Second Class,CUST-1204,Customer 1204,Home Office,Boston,Massachusetts,East,Office Supplies,Appliances,Keurig Commercial Brewer,1266.64,7,0.1,114.92
+US-NEW-2025-10075,2025-03-25,2025-03-30,Standard Class,CUST-1081,Customer 1081,Home Office,Houston,Texas,Central,Office Supplies,Storage,Fellowes Bankers Box Pack,439.7,2,0.0,99.45
+US-NEW-2025-10304,2025-03-25,2025-03-27,First Class,CUST-1031,Customer 1031,Consumer,Charlotte,North Carolina,South,Technology,Copiers,Canon imageRUNNER Advance,5949.92,6,0.0,1245.37
+US-NEW-2025-10336,2025-03-25,2025-03-30,Standard Class,CUST-1155,Customer 1155,Corporate,Boston,Massachusetts,East,Furniture,Furnishings,Eldon Executive Desk Pad,1504.52,6,0.2,-103.54
+US-NEW-2025-10484,2025-03-25,2025-03-30,Standard Class,CUST-1007,Customer 1007,Consumer,Denver,Colorado,West,Technology,Phones,Polycom Conference Unit,553.52,2,0.0,90.6
+US-NEW-2025-10098,2025-03-27,2025-03-29,First Class,CUST-1078,Customer 1078,Corporate,Seattle,Washington,West,Furniture,Furnishings,Deflect-O Chair Mat Pro,96.73,1,0.4,-20.73
+US-NEW-2025-10321,2025-03-27,2025-04-01,Standard Class,CUST-1141,Customer 1141,Corporate,Newark,New Jersey,East,Technology,Phones,Samsung Galaxy Enterprise,3115.96,5,0.0,553.56
+US-NEW-2025-10318,2025-03-27,2025-04-01,Standard Class,CUST-1151,Customer 1151,Home Office,Philadelphia,Pennsylvania,East,Technology,Copiers,Canon imageRUNNER Advance,4067.02,6,0.0,1020.8
+US-NEW-2025-10119,2025-03-27,2025-03-30,Second Class,CUST-1010,Customer 1010,Consumer,San Francisco,California,West,Office Supplies,Binders,Fellowes Heavy-Duty Binder,765.22,8,0.15,-11.77
+US-NEW-2025-10410,2025-03-27,2025-04-01,Standard Class,CUST-1017,Customer 1017,Consumer,Minneapolis,Minnesota,Central,Technology,Accessories,SanDisk Extreme SSD 2TB,843.77,1,0.1,112.84
+US-NEW-2025-10243,2025-03-28,2025-03-31,Second Class,CUST-1217,Customer 1217,Corporate,Dallas,Texas,Central,Furniture,Bookcases,Sauder Heritage Bookcase,370.61,1,0.4,-91.21
+US-NEW-2025-10389,2025-03-28,2025-04-02,Standard Class,CUST-1053,Customer 1053,Home Office,Los Angeles,California,West,Technology,Accessories,SanDisk Extreme SSD 2TB,461.14,1,0.0,125.4
+US-NEW-2025-10546,2025-03-28,2025-04-02,Standard Class,CUST-1019,Customer 1019,Consumer,Charlotte,North Carolina,South,Office Supplies,Binders,Fellowes Heavy-Duty Binder,69.62,1,0.0,11.01
+US-NEW-2025-10023,2025-03-28,2025-04-02,Standard Class,CUST-1180,Customer 1180,Corporate,Chicago,Illinois,Central,Technology,Phones,Samsung Galaxy Enterprise,329.66,1,0.0,58.56
+US-NEW-2025-10062,2025-03-29,2025-03-31,First Class,CUST-1053,Customer 1053,Corporate,Minneapolis,Minnesota,Central,Technology,Phones,Samsung Galaxy Enterprise,896.31,1,0.0,152.46
+US-NEW-2025-10173,2025-03-29,2025-04-03,Standard Class,CUST-1216,Customer 1216,Consumer,Atlanta,Georgia,South,Office Supplies,Paper,Xerox Multipurpose Paper Case,1113.22,8,0.0,186.3
+US-NEW-2025-10044,2025-03-29,2025-03-31,First Class,CUST-1033,Customer 1033,Corporate,Dallas,Texas,Central,Office Supplies,Paper,Xerox Multipurpose Paper Case,1392.03,7,0.0,298.22
+US-NEW-2025-10104,2025-03-29,2025-04-03,Standard Class,CUST-1218,Customer 1218,Consumer,Dallas,Texas,Central,Furniture,Tables,Bush Business L-Desk,1565.49,6,0.2,4.46
+US-NEW-2025-10092,2025-03-29,2025-04-03,Standard Class,CUST-1174,Customer 1174,Consumer,Miami,Florida,South,Furniture,Bookcases,O'Sullivan 5-Shelf Unit,248.47,1,0.1,8.03
+US-NEW-2025-10394,2025-03-30,2025-04-04,Standard Class,CUST-1090,Customer 1090,Corporate,Minneapolis,Minnesota,Central,Office Supplies,Storage,Fellowes Bankers Box Pack,1041.37,7,0.0,181.94
+US-NEW-2025-10583,2025-03-30,2025-04-04,Standard Class,CUST-1035,Customer 1035,Corporate,San Francisco,California,West,Technology,Copiers,Canon imageRUNNER Advance,913.85,1,0.0,161.75
+US-NEW-2025-10036,2025-04-01,2025-04-03,First Class,CUST-1093,Customer 1093,Home Office,Newark,New Jersey,East,Furniture,Chairs,Steelcase Series 1,247.1,2,0.4,-64.38
+US-NEW-2025-10108,2025-04-01,2025-04-01,Same Day,CUST-1101,Customer 1101,Consumer,Seattle,Washington,West,Furniture,Chairs,Herman Miller Sayl Chair,1753.19,3,0.1,-70.92
+US-NEW-2025-10370,2025-04-01,2025-04-06,Standard Class,CUST-1045,Customer 1045,Consumer,San Francisco,California,West,Technology,Phones,Polycom Conference Unit,8414.08,7,0.0,2205.29
+US-NEW-2025-10053,2025-04-01,2025-04-06,Standard Class,CUST-1160,Customer 1160,Consumer,Denver,Colorado,West,Furniture,Chairs,Herman Miller Sayl Chair,774.49,4,0.2,-30.98
+US-NEW-2025-10043,2025-04-01,2025-04-06,Standard Class,CUST-1043,Customer 1043,Consumer,Minneapolis,Minnesota,Central,Office Supplies,Paper,Xerox Multipurpose Paper Case,680.6,8,0.2,0.43
+US-NEW-2025-10086,2025-04-01,2025-04-06,Standard Class,CUST-1126,Customer 1126,Consumer,Atlanta,Georgia,South,Technology,Accessories,Belkin USB-C Hub Pro,8199.85,7,0.0,2026.49
+US-NEW-2025-10281,2025-04-02,2025-04-07,Standard Class,CUST-1073,Customer 1073,Consumer,Seattle,Washington,West,Office Supplies,Storage,Sterilite Modular File Crate,444.58,7,0.2,4.37
+US-NEW-2025-10114,2025-04-03,2025-04-05,First Class,CUST-1179,Customer 1179,Corporate,Seattle,Washington,West,Furniture,Furnishings,Deflect-O Chair Mat Pro,655.59,3,0.1,3.81
+US-NEW-2025-10323,2025-04-04,2025-04-09,Standard Class,CUST-1166,Customer 1166,Corporate,New York City,New York,East,Technology,Accessories,SanDisk Extreme SSD 2TB,4690.95,6,0.0,1126.36
+US-NEW-2025-10317,2025-04-04,2025-04-07,Second Class,CUST-1067,Customer 1067,Consumer,New York City,New York,East,Technology,Phones,Samsung Galaxy Enterprise,2817.33,6,0.0,721.3
+US-NEW-2025-10501,2025-04-04,2025-04-07,Second Class,CUST-1175,Customer 1175,Corporate,San Francisco,California,West,Technology,Copiers,Xerox WorkCentre 6515,6567.29,7,0.0,1295.79
+US-NEW-2025-10171,2025-04-05,2025-04-07,First Class,CUST-1060,Customer 1060,Home Office,Dallas,Texas,Central,Technology,Phones,Samsung Galaxy Enterprise,7090.4,8,0.1,975.79
+US-NEW-2025-10390,2025-04-05,2025-04-10,Standard Class,CUST-1041,Customer 1041,Corporate,Nashville,Tennessee,South,Office Supplies,Binders,Wilson Jones View Binder,805.81,6,0.1,73.64
+US-NEW-2025-10205,2025-04-05,2025-04-08,Second Class,CUST-1061,Customer 1061,Consumer,Nashville,Tennessee,South,Office Supplies,Storage,Sterilite Modular File Crate,713.9,4,0.0,140.06
+US-NEW-2025-10412,2025-04-05,2025-04-07,First Class,CUST-1174,Customer 1174,Corporate,Minneapolis,Minnesota,Central,Office Supplies,Storage,Sterilite Modular File Crate,113.02,2,0.3,-13.14
+US-NEW-2025-10528,2025-04-06,2025-04-09,Second Class,CUST-1037,Customer 1037,Home Office,Seattle,Washington,West,Office Supplies,Binders,Wilson Jones View Binder,716.84,5,0.2,-9.55
+US-NEW-2025-10369,2025-04-06,2025-04-11,Standard Class,CUST-1178,Customer 1178,Consumer,Charlotte,North Carolina,South,Office Supplies,Appliances,Fellowes Powershred 99Ci,418.62,5,0.0,85.79
+US-NEW-2025-10282,2025-04-07,2025-04-12,Standard Class,CUST-1175,Customer 1175,Corporate,Boston,Massachusetts,East,Technology,Phones,Samsung Galaxy Enterprise,6328.96,6,0.1,847.82
+US-NEW-2025-10274,2025-04-07,2025-04-12,Standard Class,CUST-1093,Customer 1093,Corporate,Chicago,Illinois,Central,Technology,Machines,HP LaserJet Pro MFP,1135.18,1,0.0,255.84
+US-NEW-2025-10120,2025-04-07,2025-04-10,Second Class,CUST-1156,Customer 1156,Corporate,Charlotte,North Carolina,South,Office Supplies,Storage,Fellowes Bankers Box Pack,216.73,4,0.1,14.19
+US-NEW-2025-10382,2025-04-08,2025-04-13,Standard Class,CUST-1087,Customer 1087,Consumer,Newark,New Jersey,East,Furniture,Bookcases,O'Sullivan 5-Shelf Unit,2226.46,5,0.2,-217.08
+US-NEW-2025-10564,2025-04-08,2025-04-10,First Class,CUST-1212,Customer 1212,Corporate,Minneapolis,Minnesota,Central,Technology,Accessories,Logitech MX Master Dock,1887.61,4,0.1,209.15
+US-NEW-2025-10338,2025-04-09,2025-04-12,Second Class,CUST-1154,Customer 1154,Corporate,Philadelphia,Pennsylvania,East,Office Supplies,Binders,Fellowes Heavy-Duty Binder,649.71,7,0.15,39.95
+US-NEW-2025-10550,2025-04-09,2025-04-14,Standard Class,CUST-1106,Customer 1106,Consumer,Minneapolis,Minnesota,Central,Office Supplies,Appliances,Keurig Commercial Brewer,255.51,8,0.0,39.82
+US-NEW-2025-10594,2025-04-09,2025-04-14,Standard Class,CUST-1186,Customer 1186,Corporate,New York City,New York,East,Technology,Phones,Samsung Galaxy Enterprise,3422.8,5,0.1,566.53
+US-NEW-2025-10444,2025-04-09,2025-04-12,Second Class,CUST-1020,Customer 1020,Consumer,New York City,New York,East,Furniture,Bookcases,O'Sullivan 5-Shelf Unit,3078.37,6,0.4,-662.52
+US-NEW-2025-10280,2025-04-10,2025-04-15,Standard Class,CUST-1132,Customer 1132,Corporate,Denver,Colorado,West,Furniture,Bookcases,Sauder Heritage Bookcase,1830.34,5,0.3,-258.52
+US-NEW-2025-10459,2025-04-10,2025-04-12,First Class,CUST-1170,Customer 1170,Corporate,Philadelphia,Pennsylvania,East,Office Supplies,Binders,Fellowes Heavy-Duty Binder,611.03,5,0.0,142.04
+US-NEW-2025-10493,2025-04-10,2025-04-13,Second Class,CUST-1178,Customer 1178,Home Office,Boston,Massachusetts,East,Office Supplies,Binders,Fellowes Heavy-Duty Binder,1181.68,8,0.3,-104.14
+US-NEW-2025-10237,2025-04-11,2025-04-13,First Class,CUST-1133,Customer 1133,Consumer,Los Angeles,California,West,Office Supplies,Paper,Hammermill Laser Print Ream,103.37,1,0.0,17.4
+US-NEW-2025-10159,2025-04-11,2025-04-16,Standard Class,CUST-1094,Customer 1094,Corporate,Los Angeles,California,West,Office Supplies,Appliances,Fellowes Powershred 99Ci,1632.25,7,0.0,228.52
+US-NEW-2025-10151,2025-04-11,2025-04-11,Same Day,CUST-1144,Customer 1144,Home Office,Chicago,Illinois,Central,Furniture,Chairs,HON Ignition Ergonomic Chair,330.37,1,0.4,-76.34
+US-NEW-2025-10446,2025-04-11,2025-04-13,First Class,CUST-1046,Customer 1046,Corporate,Los Angeles,California,West,Office Supplies,Paper,Xerox Multipurpose Paper Case,184.06,4,0.3,-21.6
+US-NEW-2025-10153,2025-04-12,2025-04-15,Second Class,CUST-1193,Customer 1193,Home Office,Charlotte,North Carolina,South,Office Supplies,Binders,Wilson Jones View Binder,703.61,7,0.0,104.63
+US-NEW-2025-10251,2025-04-12,2025-04-15,Second Class,CUST-1162,Customer 1162,Corporate,Atlanta,Georgia,South,Technology,Accessories,SanDisk Extreme SSD 2TB,363.88,1,0.15,39.77
+US-NEW-2025-10035,2025-04-13,2025-04-16,Second Class,CUST-1064,Customer 1064,Corporate,Charlotte,North Carolina,South,Furniture,Furnishings,Eldon Executive Desk Pad,1532.22,6,0.3,-148.63
+US-NEW-2025-10058,2025-04-13,2025-04-16,Second Class,CUST-1159,Customer 1159,Home Office,Atlanta,Georgia,South,Technology,Copiers,Canon imageRUNNER Advance,3986.88,4,0.1,492.09
+US-NEW-2025-10012,2025-04-13,2025-04-15,First Class,CUST-1143,Customer 1143,Consumer,Chicago,Illinois,Central,Technology,Copiers,Cisco Smart IP Phone,27411.03,8,0.1,7675.09
+US-NEW-2025-10373,2025-04-13,2025-04-18,Standard Class,CUST-1153,Customer 1153,Corporate,Philadelphia,Pennsylvania,East,Furniture,Tables,Safco Conference Table 8ft,2662.33,5,0.2,-77.81
+US-NEW-2025-10347,2025-04-14,2025-04-16,First Class,CUST-1015,Customer 1015,Consumer,Philadelphia,Pennsylvania,East,Technology,Machines,HP LaserJet Pro MFP,5547.53,8,0.0,993.87
+US-NEW-2025-10257,2025-04-15,2025-04-18,Second Class,CUST-1213,Customer 1213,Consumer,Houston,Texas,Central,Technology,Copiers,Xerox WorkCentre 6515,3997.1,4,0.1,446.87
+US-NEW-2025-10124,2025-04-15,2025-04-18,Second Class,CUST-1154,Customer 1154,Home Office,Miami,Florida,South,Technology,Machines,Epson EcoTank Commercial,880.63,1,0.0,174.6
+US-NEW-2025-10512,2025-04-16,2025-04-19,Second Class,CUST-1011,Customer 1011,Corporate,Atlanta,Georgia,South,Furniture,Furnishings,Deflect-O Chair Mat Pro,1614.89,4,0.3,-311.73
+US-NEW-2025-10266,2025-04-16,2025-04-16,Same Day,CUST-1096,Customer 1096,Consumer,New York City,New York,East,Technology,Machines,Brother Enterprise Scanner,5179.12,6,0.1,442.4
+US-NEW-2025-10102,2025-04-16,2025-04-21,Standard Class,CUST-1213,Customer 1213,Consumer,Boston,Massachusetts,East,Furniture,Chairs,Herman Miller Sayl Chair,971.17,2,0.3,-57.95
+US-NEW-2025-10111,2025-04-17,2025-04-22,Standard Class,CUST-1006,Customer 1006,Consumer,Boston,Massachusetts,East,Technology,Phones,Polycom Conference Unit,2776.94,3,0.15,287.8
+US-NEW-2025-10556,2025-04-17,2025-04-20,Second Class,CUST-1084,Customer 1084,Corporate,Philadelphia,Pennsylvania,East,Furniture,Tables,Bretford Training Desk,1296.88,4,0.2,-109.65
+US-NEW-2025-10545,2025-04-18,2025-04-20,First Class,CUST-1169,Customer 1169,Consumer,New York City,New York,East,Office Supplies,Paper,Hammermill Laser Print Ream,810.73,4,0.1,106.34
+US-NEW-2025-10189,2025-04-18,2025-04-23,Standard Class,CUST-1151,Customer 1151,Consumer,Seattle,Washington,West,Office Supplies,Appliances,Keurig Commercial Brewer,281.57,2,0.2,3.62
+US-NEW-2025-10296,2025-04-18,2025-04-23,Standard Class,CUST-1044,Customer 1044,Corporate,Chicago,Illinois,Central,Furniture,Tables,Bretford Training Desk,3462.77,8,0.1,-78.24
+US-NEW-2025-10107,2025-04-18,2025-04-20,First Class,CUST-1165,Customer 1165,Home Office,Boston,Massachusetts,East,Office Supplies,Storage,Fellowes Bankers Box Pack,769.59,5,0.0,112.84
+US-NEW-2025-10351,2025-04-18,2025-04-18,Same Day,CUST-1160,Customer 1160,Corporate,New York City,New York,East,Office Supplies,Binders,Fellowes Heavy-Duty Binder,373.15,6,0.0,76.16
+US-NEW-2025-10194,2025-04-19,2025-04-24,Standard Class,CUST-1045,Customer 1045,Corporate,Houston,Texas,Central,Office Supplies,Storage,Sterilite Modular File Crate,908.76,8,0.1,157.04
+US-NEW-2025-10383,2025-04-20,2025-04-23,Second Class,CUST-1035,Customer 1035,Consumer,Boston,Massachusetts,East,Technology,Copiers,Canon imageRUNNER Advance,1145.0,1,0.0,234.06
+US-NEW-2025-10084,2025-04-20,2025-04-25,Standard Class,CUST-1119,Customer 1119,Consumer,Boston,Massachusetts,East,Furniture,Tables,Safco Conference Table 8ft,1335.71,5,0.3,-199.65
+US-NEW-2025-10192,2025-04-21,2025-04-26,Standard Class,CUST-1199,Customer 1199,Consumer,Dallas,Texas,Central,Furniture,Bookcases,Sauder Heritage Bookcase,3794.99,8,0.1,39.76
+US-NEW-2025-10345,2025-04-21,2025-04-26,Standard Class,CUST-1182,Customer 1182,Consumer,Denver,Colorado,West,Office Supplies,Storage,Sterilite Modular File Crate,656.29,6,0.2,-5.54
+US-NEW-2025-10096,2025-04-21,2025-04-26,Standard Class,CUST-1170,Customer 1170,Consumer,Minneapolis,Minnesota,Central,Office Supplies,Binders,Fellowes Heavy-Duty Binder,156.97,4,0.1,26.49
+US-NEW-2025-10325,2025-04-21,2025-04-23,First Class,CUST-1066,Customer 1066,Corporate,Minneapolis,Minnesota,Central,Office Supplies,Appliances,Fellowes Powershred 99Ci,272.03,5,0.1,22.7
+US-NEW-2025-10360,2025-04-21,2025-04-26,Standard Class,CUST-1054,Customer 1054,Home Office,New York City,New York,East,Technology,Machines,Epson EcoTank Commercial,3494.87,4,0.2,222.69
+US-NEW-2025-10066,2025-04-21,2025-04-24,Second Class,CUST-1189,Customer 1189,Consumer,Miami,Florida,South,Technology,Copiers,Xerox WorkCentre 6515,2744.45,5,0.0,442.11
+US-NEW-2025-10166,2025-04-22,2025-04-24,First Class,CUST-1115,Customer 1115,Home Office,New York City,New York,East,Technology,Copiers,Canon imageRUNNER Advance,391.06,1,0.2,7.43
+US-NEW-2025-10573,2025-04-22,2025-04-27,Standard Class,CUST-1049,Customer 1049,Corporate,Philadelphia,Pennsylvania,East,Technology,Accessories,Belkin USB-C Hub Pro,1240.74,3,0.15,112.29
+US-NEW-2025-10049,2025-04-22,2025-04-22,Same Day,CUST-1023,Customer 1023,Consumer,Boston,Massachusetts,East,Furniture,Chairs,Steelcase Series 1,3954.34,7,0.1,233.05
+US-NEW-2025-10248,2025-04-22,2025-04-27,Standard Class,CUST-1156,Customer 1156,Home Office,Newark,New Jersey,East,Office Supplies,Paper,Hammermill Laser Print Ream,253.18,4,0.0,35.01
+US-NEW-2025-10355,2025-04-22,2025-04-27,Standard Class,CUST-1097,Customer 1097,Corporate,Houston,Texas,Central,Technology,Accessories,Belkin USB-C Hub Pro,2416.35,7,0.15,381.16
+US-NEW-2025-10213,2025-04-23,2025-04-25,First Class,CUST-1058,Customer 1058,Corporate,Miami,Florida,South,Furniture,Chairs,Steelcase Series 1,587.36,1,0.2,-21.91
+US-NEW-2025-10228,2025-04-23,2025-04-28,Standard Class,CUST-1042,Customer 1042,Consumer,San Francisco,California,West,Technology,Accessories,SanDisk Extreme SSD 2TB,4244.03,7,0.0,908.6
+US-NEW-2025-10027,2025-04-23,2025-04-25,First Class,CUST-1127,Customer 1127,Corporate,Nashville,Tennessee,South,Office Supplies,Binders,Fellowes Heavy-Duty Binder,482.49,8,0.0,126.44
+US-NEW-2025-10116,2025-04-23,2025-04-25,First Class,CUST-1153,Customer 1153,Consumer,Atlanta,Georgia,South,Furniture,Tables,Bush Business L-Desk,1158.26,5,0.3,-248.39
+US-NEW-2025-10464,2025-04-24,2025-04-29,Standard Class,CUST-1138,Customer 1138,Consumer,New York City,New York,East,Office Supplies,Paper,Hammermill Laser Print Ream,201.64,3,0.1,3.46
+US-NEW-2025-10426,2025-04-24,2025-04-29,Standard Class,CUST-1113,Customer 1113,Consumer,Nashville,Tennessee,South,Office Supplies,Appliances,Fellowes Powershred 99Ci,484.42,5,0.1,49.67
+US-NEW-2025-10181,2025-04-24,2025-04-27,Second Class,CUST-1023,Customer 1023,Corporate,Houston,Texas,Central,Technology,Accessories,SanDisk Extreme SSD 2TB,7383.46,7,0.0,1174.86
+US-NEW-2025-10025,2025-04-24,2025-04-27,Second Class,CUST-1015,Customer 1015,Consumer,Los Angeles,California,West,Office Supplies,Paper,Xerox Multipurpose Paper Case,167.7,2,0.1,17.55
+US-NEW-2025-10001,2025-04-25,2025-04-30,Standard Class,CUST-1049,Customer 1049,Corporate,Newark,New Jersey,East,Furniture,Furnishings,Eldon Executive Desk Pad,282.85,1,0.3,-49.22
+US-NEW-2025-10576,2025-04-25,2025-04-30,Standard Class,CUST-1051,Customer 1051,Home Office,Philadelphia,Pennsylvania,East,Furniture,Bookcases,Sauder Heritage Bookcase,1692.87,7,0.1,45.2
+US-NEW-2025-10169,2025-04-25,2025-04-30,Standard Class,CUST-1206,Customer 1206,Home Office,Minneapolis,Minnesota,Central,Furniture,Chairs,Herman Miller Sayl Chair,1750.12,3,0.2,-161.84
+US-NEW-2025-10196,2025-04-25,2025-04-30,Standard Class,CUST-1031,Customer 1031,Consumer,New York City,New York,East,Office Supplies,Storage,Fellowes Bankers Box Pack,632.44,6,0.0,99.23
+US-NEW-2025-10001,2025-04-25,2025-04-30,Standard Class,CUST-1049,Customer 1049,Corporate,Newark,New Jersey,East,Furniture,Furnishings,Eldon Executive Desk Pad,282.85,1,0.3,-49.22
+US-NEW-2025-10162,2025-04-26,2025-05-01,Standard Class,CUST-1186,Customer 1186,Home Office,Philadelphia,Pennsylvania,East,Furniture,Tables,Safco Conference Table 8ft,1952.87,7,0.2,-239.3
+US-NEW-2025-10406,2025-04-26,2025-04-29,Second Class,CUST-1156,Customer 1156,Consumer,Minneapolis,Minnesota,Central,Office Supplies,Storage,Sterilite Modular File Crate,596.04,7,0.0,104.56
+US-NEW-2025-10100,2025-04-26,2025-04-26,Same Day,CUST-1043,Customer 1043,Consumer,Los Angeles,California,West,Technology,Accessories,Belkin USB-C Hub Pro,2633.54,5,0.1,209.75
+US-NEW-2025-10491,2025-04-26,2025-05-01,Standard Class,CUST-1052,Customer 1052,Corporate,New York City,New York,East,Furniture,Bookcases,Sauder Heritage Bookcase,2925.66,5,0.1,114.67
+US-NEW-2025-10033,2025-04-27,2025-04-30,Second Class,CUST-1002,Customer 1002,Corporate,Nashville,Tennessee,South,Technology,Phones,Samsung Galaxy Enterprise,3442.69,6,0.0,646.55
+US-NEW-2025-10448,2025-04-27,2025-05-02,Standard Class,CUST-1212,Customer 1212,Consumer,Minneapolis,Minnesota,Central,Technology,Machines,HP LaserJet Pro MFP,2805.68,3,0.0,622.54
+US-NEW-2025-10097,2025-04-27,2025-05-02,Standard Class,CUST-1189,Customer 1189,Consumer,Los Angeles,California,West,Office Supplies,Storage,Fellowes Bankers Box Pack,110.25,3,0.3,-14.74
+US-NEW-2025-10279,2025-04-27,2025-04-27,Same Day,CUST-1052,Customer 1052,Corporate,Nashville,Tennessee,South,Furniture,Furnishings,Deflect-O Chair Mat Pro,1826.03,5,0.3,-208.95
+US-NEW-2025-10118,2025-04-28,2025-05-03,Standard Class,CUST-1200,Customer 1200,Home Office,Miami,Florida,South,Office Supplies,Paper,Hammermill Laser Print Ream,371.75,4,0.0,69.45
+US-NEW-2025-10542,2025-04-29,2025-05-02,Second Class,CUST-1024,Customer 1024,Home Office,Houston,Texas,Central,Technology,Phones,Cisco Smart IP Phone,1158.67,3,0.0,264.87
+US-NEW-2025-10356,2025-04-29,2025-05-04,Standard Class,CUST-1064,Customer 1064,Consumer,Newark,New Jersey,East,Technology,Copiers,Xerox WorkCentre 6515,3573.22,8,0.0,735.48
+US-NEW-2025-10101,2025-04-30,2025-05-02,First Class,CUST-1026,Customer 1026,Corporate,Denver,Colorado,West,Furniture,Chairs,Herman Miller Sayl Chair,3051.54,7,0.3,-406.4
+US-NEW-2025-10217,2025-04-30,2025-05-05,Standard Class,CUST-1123,Customer 1123,Corporate,New York City,New York,East,Office Supplies,Appliances,Keurig Commercial Brewer,772.78,6,0.0,121.95
+US-NEW-2025-10239,2025-04-30,2025-05-05,Standard Class,CUST-1117,Customer 1117,Corporate,Boston,Massachusetts,East,Technology,Machines,Epson EcoTank Commercial,5814.57,8,0.2,269.85
+US-NEW-2025-10234,2025-05-01,2025-05-04,Second Class,CUST-1127,Customer 1127,Corporate,Seattle,Washington,West,Office Supplies,Storage,Fellowes Bankers Box Pack,712.37,8,0.2,13.53
+US-NEW-2025-10480,2025-05-01,2025-05-03,First Class,CUST-1011,Customer 1011,Consumer,Atlanta,Georgia,South,Furniture,Tables,Logitech MX Master Dock,3650.0,5,0.5,-1480.0
+US-NEW-2025-10018,2025-05-01,2025-05-04,Second Class,CUST-1178,Customer 1178,Consumer,Philadelphia,Pennsylvania,East,Furniture,Bookcases,Sauder Heritage Bookcase,1500.96,4,0.3,-255.17
+US-NEW-2025-10067,2025-05-01,2025-05-06,Standard Class,CUST-1002,Customer 1002,Consumer,Philadelphia,Pennsylvania,East,Office Supplies,Binders,Fellowes Heavy-Duty Binder,304.86,5,0.15,11.79
+US-NEW-2025-10433,2025-05-01,2025-05-04,Second Class,CUST-1104,Customer 1104,Consumer,Minneapolis,Minnesota,Central,Office Supplies,Storage,Sterilite Modular File Crate,460.19,3,0.2,-26.38
+US-NEW-2025-10541,2025-05-01,2025-05-03,First Class,CUST-1218,Customer 1218,Home Office,Nashville,Tennessee,South,Furniture,Bookcases,O'Sullivan 5-Shelf Unit,3330.25,8,0.1,250.71
+US-NEW-2025-10264,2025-05-01,2025-05-01,Same Day,CUST-1117,Customer 1117,Corporate,San Francisco,California,West,Furniture,Furnishings,Eldon Executive Desk Pad,3280.72,7,0.2,-119.87
+US-NEW-2025-10113,2025-05-01,2025-05-06,Standard Class,CUST-1177,Customer 1177,Consumer,Los Angeles,California,West,Office Supplies,Appliances,Fellowes Powershred 99Ci,893.66,5,0.0,163.47
+US-NEW-2025-10146,2025-05-01,2025-05-06,Standard Class,CUST-1127,Customer 1127,Consumer,Los Angeles,California,West,Technology,Phones,Cisco Smart IP Phone,3037.77,6,0.0,677.3
+US-NEW-2025-10358,2025-05-02,2025-05-07,Standard Class,CUST-1123,Customer 1123,Home Office,Dallas,Texas,Central,Office Supplies,Paper,Xerox Multipurpose Paper Case,345.6,3,0.0,71.55
+US-NEW-2025-10353,2025-05-02,2025-05-07,Standard Class,CUST-1210,Customer 1210,Corporate,Newark,New Jersey,East,Office Supplies,Storage,Sterilite Modular File Crate,75.84,1,0.0,9.63
+US-NEW-2025-10489,2025-05-02,2025-05-07,Standard Class,CUST-1116,Customer 1116,Consumer,Dallas,Texas,Central,Office Supplies,Appliances,Fellowes Powershred 99Ci,551.8,8,0.1,54.53
+US-NEW-2025-10303,2025-05-02,2025-05-02,Same Day,CUST-1127,Customer 1127,Consumer,Seattle,Washington,West,Office Supplies,Binders,Fellowes Heavy-Duty Binder,535.22,7,0.0,73.56
+US-NEW-2025-10262,2025-05-03,2025-05-08,Standard Class,CUST-1217,Customer 1217,Corporate,Newark,New Jersey,East,Furniture,Tables,Safco Conference Table 8ft,2818.29,7,0.4,-765.22
+US-NEW-2025-10514,2025-05-03,2025-05-08,Standard Class,CUST-1159,Customer 1159,Consumer,San Francisco,California,West,Office Supplies,Appliances,Keurig Commercial Brewer,314.2,2,0.2,19.79
+US-NEW-2025-10588,2025-05-03,2025-05-05,First Class,CUST-1006,Customer 1006,Home Office,Boston,Massachusetts,East,Office Supplies,Storage,Sterilite Modular File Crate,214.26,1,0.0,44.32
+US-NEW-2025-10016,2025-05-03,2025-05-08,Standard Class,CUST-1093,Customer 1093,Corporate,San Francisco,California,West,Furniture,Tables,Safco Conference Table 8ft,1933.46,6,0.2,-220.63
+US-NEW-2025-10495,2025-05-03,2025-05-06,Second Class,CUST-1069,Customer 1069,Home Office,Houston,Texas,Central,Technology,Machines,Brother Enterprise Scanner,4575.03,4,0.0,965.12
+US-NEW-2025-10529,2025-05-03,2025-05-08,Standard Class,CUST-1163,Customer 1163,Home Office,Minneapolis,Minnesota,Central,Furniture,Chairs,HON Ignition Ergonomic Chair,477.95,1,0.1,12.03
+US-NEW-2025-10536,2025-05-04,2025-05-06,First Class,CUST-1110,Customer 1110,Consumer,Boston,Massachusetts,East,Furniture,Furnishings,Deflect-O Chair Mat Pro,4178.13,6,0.2,-292.42
+US-NEW-2025-10292,2025-05-04,2025-05-06,First Class,CUST-1171,Customer 1171,Corporate,Newark,New Jersey,East,Office Supplies,Storage,Fellowes Bankers Box Pack,376.61,7,0.2,-2.22
+US-NEW-2025-10409,2025-05-04,2025-05-09,Standard Class,CUST-1035,Customer 1035,Consumer,Charlotte,North Carolina,South,Furniture,Furnishings,Eldon Executive Desk Pad,387.27,1,0.2,-11.33
+US-NEW-2025-10052,2025-05-04,2025-05-09,Standard Class,CUST-1013,Customer 1013,Consumer,Boston,Massachusetts,East,Furniture,Chairs,HON Ignition Ergonomic Chair,4076.75,8,0.3,-550.09
+US-NEW-2025-10051,2025-05-05,2025-05-10,Standard Class,CUST-1068,Customer 1068,Corporate,Houston,Texas,Central,Office Supplies,Binders,Fellowes Heavy-Duty Binder,565.14,6,0.3,-49.31
+US-NEW-2025-10560,2025-05-05,2025-05-07,First Class,CUST-1144,Customer 1144,Corporate,Houston,Texas,Central,Furniture,Bookcases,O'Sullivan 5-Shelf Unit,2767.6,6,0.3,-347.2
+US-NEW-2025-10595,2025-05-05,2025-05-05,Same Day,CUST-1040,Customer 1040,Consumer,Nashville,Tennessee,South,Furniture,Bookcases,O'Sullivan 5-Shelf Unit,1401.91,3,0.4,-397.41
+US-NEW-2025-10534,2025-05-06,2025-05-09,Second Class,CUST-1174,Customer 1174,Consumer,Chicago,Illinois,Central,Office Supplies,Paper,Xerox Multipurpose Paper Case,479.03,7,0.15,6.57
+US-NEW-2025-10454,2025-05-06,2025-05-11,Standard Class,CUST-1185,Customer 1185,Corporate,Boston,Massachusetts,East,Office Supplies,Storage,Sterilite Modular File Crate,462.46,7,0.0,48.36
+US-NEW-2025-10463,2025-05-06,2025-05-11,Standard Class,CUST-1028,Customer 1028,Corporate,Boston,Massachusetts,East,Technology,Machines,Brother Enterprise Scanner,7375.82,7,0.0,1063.13
+US-NEW-2025-10293,2025-05-07,2025-05-12,Standard Class,CUST-1162,Customer 1162,Home Office,Boston,Massachusetts,East,Furniture,Tables,Safco Conference Table 8ft,738.77,3,0.1,13.56
+US-NEW-2025-10402,2025-05-08,2025-05-10,First Class,CUST-1056,Customer 1056,Corporate,Boston,Massachusetts,East,Technology,Accessories,Logitech MX Master Dock,3101.18,4,0.0,782.15
+US-NEW-2025-10436,2025-05-08,2025-05-13,Standard Class,CUST-1046,Customer 1046,Corporate,Minneapolis,Minnesota,Central,Technology,Copiers,Xerox WorkCentre 6515,6213.36,5,0.0,965.63
+US-NEW-2025-10384,2025-05-08,2025-05-13,Standard Class,CUST-1065,Customer 1065,Corporate,Charlotte,North Carolina,South,Furniture,Bookcases,O'Sullivan 5-Shelf Unit,4816.33,7,0.1,-138.72
+US-NEW-2025-10590,2025-05-08,2025-05-10,First Class,CUST-1041,Customer 1041,Consumer,San Francisco,California,West,Office Supplies,Binders,Fellowes Heavy-Duty Binder,29.6,1,0.0,3.57
+US-NEW-2025-10294,2025-05-08,2025-05-11,Second Class,CUST-1109,Customer 1109,Corporate,New York City,New York,East,Furniture,Chairs,HON Ignition Ergonomic Chair,3309.64,6,0.2,-392.25
+US-NEW-2025-10068,2025-05-08,2025-05-13,Standard Class,CUST-1130,Customer 1130,Consumer,Denver,Colorado,West,Office Supplies,Binders,Fellowes Heavy-Duty Binder,279.02,6,0.0,49.46
+US-NEW-2025-10582,2025-05-09,2025-05-12,Second Class,CUST-1153,Customer 1153,Consumer,San Francisco,California,West,Office Supplies,Storage,Sterilite Modular File Crate,1014.86,6,0.1,58.57
+US-NEW-2025-10221,2025-05-09,2025-05-12,Second Class,CUST-1083,Customer 1083,Consumer,Charlotte,North Carolina,South,Office Supplies,Binders,Fellowes Heavy-Duty Binder,277.97,6,0.0,60.25
+US-NEW-2025-10432,2025-05-09,2025-05-11,First Class,CUST-1040,Customer 1040,Consumer,Minneapolis,Minnesota,Central,Office Supplies,Storage,Sterilite Modular File Crate,213.59,5,0.2,-0.07
+US-NEW-2025-10050,2025-05-11,2025-05-16,Standard Class,CUST-1145,Customer 1145,Corporate,New York City,New York,East,Office Supplies,Binders,Fellowes Heavy-Duty Binder,304.6,4,0.0,72.52
+US-NEW-2025-10496,2025-05-11,2025-05-16,Standard Class,CUST-1079,Customer 1079,Consumer,Chicago,Illinois,Central,Furniture,Tables,Bush Business L-Desk,2819.39,4,0.1,-44.98
+US-NEW-2025-10540,2025-05-11,2025-05-16,Standard Class,CUST-1048,Customer 1048,Home Office,New York City,New York,East,Technology,Accessories,Belkin USB-C Hub Pro,369.67,1,0.15,47.58
+US-NEW-2025-10183,2025-05-11,2025-05-16,Standard Class,CUST-1201,Customer 1201,Consumer,Newark,New Jersey,East,Office Supplies,Binders,Fellowes Heavy-Duty Binder,489.55,4,0.0,86.96
+US-NEW-2025-10511,2025-05-12,2025-05-17,Standard Class,CUST-1163,Customer 1163,Corporate,New York City,New York,East,Furniture,Chairs,Steelcase Series 1,252.1,1,0.3,-32.67
+US-NEW-2025-10299,2025-05-12,2025-05-14,First Class,CUST-1008,Customer 1008,Corporate,Dallas,Texas,Central,Furniture,Furnishings,Eldon Executive Desk Pad,5031.11,8,0.2,-406.08
+US-NEW-2025-10207,2025-05-12,2025-05-15,Second Class,CUST-1045,Customer 1045,Home Office,San Francisco,California,West,Technology,Phones,Cisco Smart IP Phone,1027.25,4,0.0,289.61
+US-NEW-2025-10526,2025-05-12,2025-05-17,Standard Class,CUST-1130,Customer 1130,Corporate,Newark,New Jersey,East,Technology,Copiers,Canon imageRUNNER Advance,1016.94,4,0.0,202.8
+US-NEW-2025-10218,2025-05-13,2025-05-18,Standard Class,CUST-1111,Customer 1111,Consumer,Newark,New Jersey,East,Technology,Phones,Polycom Conference Unit,5209.57,5,0.0,945.55
+US-NEW-2025-10330,2025-05-14,2025-05-19,Standard Class,CUST-1213,Customer 1213,Consumer,Boston,Massachusetts,East,Office Supplies,Appliances,Keurig Commercial Brewer,119.28,1,0.0,21.24
+US-NEW-2025-10020,2025-05-14,2025-05-19,Standard Class,CUST-1130,Customer 1130,Corporate,Atlanta,Georgia,South,Technology,Phones,Samsung Galaxy Enterprise,2702.78,4,0.1,460.75
+US-NEW-2025-10046,2025-05-14,2025-05-19,Standard Class,CUST-1115,Customer 1115,Home Office,New York City,New York,East,Furniture,Tables,Bush Business L-Desk,3816.86,8,0.2,-229.19
+US-NEW-2025-10109,2025-05-14,2025-05-19,Standard Class,CUST-1014,Customer 1014,Home Office,Charlotte,North Carolina,South,Office Supplies,Appliances,Fellowes Powershred 99Ci,214.09,1,0.0,40.1
+US-NEW-2025-10028,2025-05-14,2025-05-19,Standard Class,CUST-1196,Customer 1196,Consumer,Chicago,Illinois,Central,Furniture,Tables,Bush Business L-Desk,3844.66,5,0.1,48.59
+US-NEW-2025-10413,2025-05-15,2025-05-20,Standard Class,CUST-1112,Customer 1112,Consumer,Dallas,Texas,Central,Technology,Phones,Polycom Conference Unit,3213.38,4,0.3,109.89
+US-NEW-2025-10270,2025-05-15,2025-05-20,Standard Class,CUST-1129,Customer 1129,Home Office,Newark,New Jersey,East,Technology,Accessories,Logitech MX Master Dock,2121.34,3,0.0,478.04
+US-NEW-2025-10561,2025-05-15,2025-05-20,Standard Class,CUST-1055,Customer 1055,Consumer,Newark,New Jersey,East,Technology,Phones,Samsung Galaxy Enterprise,4698.71,7,0.15,405.5
+US-NEW-2025-10531,2025-05-15,2025-05-18,Second Class,CUST-1203,Customer 1203,Consumer,Boston,Massachusetts,East,Furniture,Furnishings,Deflect-O Chair Mat Pro,1435.69,3,0.1,112.55
+US-NEW-2025-10333,2025-05-15,2025-05-20,Standard Class,CUST-1216,Customer 1216,Consumer,Dallas,Texas,Central,Technology,Machines,HP LaserJet Pro MFP,3068.1,5,0.0,526.01
+US-NEW-2025-10411,2025-05-16,2025-05-19,Second Class,CUST-1190,Customer 1190,Consumer,Seattle,Washington,West,Furniture,Furnishings,Deflect-O Chair Mat Pro,851.99,2,0.2,-75.94
+US-NEW-2025-10267,2025-05-16,2025-05-16,Same Day,CUST-1180,Customer 1180,Consumer,Boston,Massachusetts,East,Technology,Copiers,Canon imageRUNNER Advance,4546.6,5,0.0,1005.25
+US-NEW-2025-10584,2025-05-16,2025-05-21,Standard Class,CUST-1055,Customer 1055,Corporate,Philadelphia,Pennsylvania,East,Technology,Machines,Epson EcoTank Commercial,3332.73,5,0.0,848.8
+US-NEW-2025-10442,2025-05-16,2025-05-21,Standard Class,CUST-1180,Customer 1180,Consumer,Seattle,Washington,West,Technology,Copiers,Canon imageRUNNER Advance,2342.34,3,0.15,88.8
+US-NEW-2025-10483,2025-05-16,2025-05-18,First Class,CUST-1147,Customer 1147,Corporate,Philadelphia,Pennsylvania,East,Office Supplies,Storage,Sterilite Modular File Crate,464.47,7,0.1,73.8
+US-NEW-2025-10428,2025-05-17,2025-05-22,Standard Class,CUST-1082,Customer 1082,Consumer,New York City,New York,East,Technology,Copiers,Xerox WorkCentre 6515,714.08,3,0.0,227.71
+US-NEW-2025-10566,2025-05-17,2025-05-22,Standard Class,CUST-1059,Customer 1059,Home Office,San Francisco,California,West,Office Supplies,Storage,Fellowes Bankers Box Pack,220.69,2,0.0,37.3
+US-NEW-2025-10154,2025-05-17,2025-05-17,Same Day,CUST-1217,Customer 1217,Consumer,Minneapolis,Minnesota,Central,Office Supplies,Storage,Fellowes Bankers Box Pack,932.7,6,0.3,-35.2
+US-NEW-2025-10208,2025-05-18,2025-05-21,Second Class,CUST-1024,Customer 1024,Home Office,Los Angeles,California,West,Technology,Phones,Polycom Conference Unit,5268.91,7,0.0,1126.11
+US-NEW-2025-10000,2025-05-19,2025-05-24,Standard Class,CUST-1045,Customer 1045,Corporate,Philadelphia,Pennsylvania,East,Technology,Accessories,SanDisk Extreme SSD 2TB,1953.21,7,0.1,180.14
+US-NEW-2025-10499,2025-05-19,2025-05-21,First Class,CUST-1030,Customer 1030,Consumer,Denver,Colorado,West,Furniture,Chairs,HON Ignition Ergonomic Chair,782.17,4,0.4,-205.93
+US-NEW-2025-10000,2025-05-19,2025-05-24,Standard Class,CUST-1045,Customer 1045,Corporate,Philadelphia,Pennsylvania,East,Technology,Accessories,SanDisk Extreme SSD 2TB,1953.21,7,0.1,180.14
+US-NEW-2025-10309,2025-05-19,2025-05-21,First Class,CUST-1039,Customer 1039,Consumer,San Francisco,California,West,Technology,Phones,Cisco Smart IP Phone,2999.96,6,0.0,624.86
+US-NEW-2025-10395,2025-05-19,2025-05-21,First Class,CUST-1141,Customer 1141,Corporate,Seattle,Washington,West,Technology,Phones,Cisco Smart IP Phone,4395.11,6,0.0,926.51
+US-NEW-2025-10087,2025-05-19,2025-05-22,Second Class,CUST-1171,Customer 1171,Corporate,Chicago,Illinois,Central,Technology,Machines,HP LaserJet Pro MFP,602.8,1,0.0,105.44
+US-NEW-2025-10152,2025-05-20,2025-05-25,Standard Class,CUST-1192,Customer 1192,Consumer,Miami,Florida,South,Furniture,Bookcases,O'Sullivan 5-Shelf Unit,944.77,4,0.1,43.86
+US-NEW-2025-10172,2025-05-21,2025-05-24,Second Class,CUST-1009,Customer 1009,Corporate,Nashville,Tennessee,South,Furniture,Furnishings,Eldon Executive Desk Pad,566.06,1,0.3,-58.23
+US-NEW-2025-10210,2025-05-21,2025-05-23,First Class,CUST-1113,Customer 1113,Corporate,Newark,New Jersey,East,Office Supplies,Paper,Xerox Multipurpose Paper Case,1224.93,7,0.0,161.67
+US-NEW-2025-10440,2025-05-22,2025-05-27,Standard Class,CUST-1019,Customer 1019,Corporate,Nashville,Tennessee,South,Technology,Phones,Polycom Conference Unit,4796.75,4,0.0,1137.49
+US-NEW-2025-10220,2025-05-22,2025-05-24,First Class,CUST-1111,Customer 1111,Consumer,Newark,New Jersey,East,Technology,Accessories,Belkin USB-C Hub Pro,6944.38,8,0.2,226.33
+US-NEW-2025-10085,2025-05-22,2025-05-27,Standard Class,CUST-1020,Customer 1020,Consumer,Seattle,Washington,West,Technology,Copiers,Steelcase Series 1,3164.13,1,0.3,885.96
+US-NEW-2025-10322,2025-05-23,2025-05-28,Standard Class,CUST-1011,Customer 1011,Consumer,San Francisco,California,West,Furniture,Tables,Safco Conference Table 8ft,2866.21,5,0.1,218.0
+US-NEW-2025-10574,2025-05-24,2025-05-24,Same Day,CUST-1063,Customer 1063,Corporate,Denver,Colorado,West,Office Supplies,Appliances,Fellowes Powershred 99Ci,324.59,5,0.15,30.35
+US-NEW-2025-10538,2025-05-24,2025-05-27,Second Class,CUST-1163,Customer 1163,Consumer,Boston,Massachusetts,East,Furniture,Tables,Bush Business L-Desk,2782.78,8,0.1,-67.09
+US-NEW-2025-10094,2025-05-24,2025-05-27,Second Class,CUST-1188,Customer 1188,Corporate,Seattle,Washington,West,Office Supplies,Binders,Wilson Jones View Binder,77.89,2,0.1,5.79
+US-NEW-2025-10302,2025-05-25,2025-05-30,Standard Class,CUST-1010,Customer 1010,Corporate,Minneapolis,Minnesota,Central,Office Supplies,Paper,Hammermill Laser Print Ream,204.34,2,0.2,10.88
+US-NEW-2025-10388,2025-05-25,2025-05-30,Standard Class,CUST-1056,Customer 1056,Consumer,Dallas,Texas,Central,Technology,Machines,HP LaserJet Pro MFP,2334.34,7,0.0,320.37
+US-NEW-2025-10479,2025-05-25,2025-05-30,Standard Class,CUST-1126,Customer 1126,Corporate,Boston,Massachusetts,East,Office Supplies,Appliances,Fellowes Powershred 99Ci,1140.12,5,0.0,160.76
+US-NEW-2025-10532,2025-05-25,2025-05-25,Same Day,CUST-1218,Customer 1218,Corporate,Charlotte,North Carolina,South,Office Supplies,Appliances,Keurig Commercial Brewer,1501.12,7,0.0,295.82
+US-NEW-2025-10577,2025-05-25,2025-05-27,First Class,CUST-1185,Customer 1185,Consumer,Dallas,Texas,Central,Technology,Accessories,Belkin USB-C Hub Pro,492.41,1,0.0,100.35
+US-NEW-2025-10088,2025-05-25,2025-05-25,Same Day,CUST-1103,Customer 1103,Consumer,Los Angeles,California,West,Furniture,Furnishings,Deflect-O Chair Mat Pro,2673.17,7,0.3,-374.42
+US-NEW-2025-10255,2025-05-26,2025-05-29,Second Class,CUST-1218,Customer 1218,Corporate,Newark,New Jersey,East,Office Supplies,Appliances,Fellowes Powershred 99Ci,529.6,7,0.0,75.16
+US-NEW-2025-10510,2025-05-26,2025-05-31,Standard Class,CUST-1019,Customer 1019,Consumer,Atlanta,Georgia,South,Technology,Accessories,Logitech MX Master Dock,5296.03,5,0.0,1016.49
+US-NEW-2025-10199,2025-05-26,2025-05-28,First Class,CUST-1047,Customer 1047,Consumer,Newark,New Jersey,East,Furniture,Tables,Bush Business L-Desk,1119.94,3,0.1,52.31
+US-NEW-2025-10197,2025-05-26,2025-05-31,Standard Class,CUST-1072,Customer 1072,Home Office,Los Angeles,California,West,Office Supplies,Storage,Sterilite Modular File Crate,1000.23,8,0.0,156.4
+US-NEW-2025-10312,2025-05-26,2025-05-31,Standard Class,CUST-1101,Customer 1101,Corporate,Dallas,Texas,Central,Technology,Phones,Samsung Galaxy Enterprise,5743.12,8,0.0,1070.06
+US-NEW-2025-10040,2025-05-26,2025-05-31,Standard Class,CUST-1200,Customer 1200,Corporate,Seattle,Washington,West,Furniture,Furnishings,Deflect-O Chair Mat Pro,2175.72,5,0.3,-390.69
+US-NEW-2025-10003,2025-05-26,2025-05-29,Second Class,CUST-1088,Customer 1088,Home Office,Seattle,Washington,West,Furniture,Tables,Bush Business L-Desk,1967.36,4,0.3,-182.12
+US-NEW-2025-10363,2025-05-26,2025-05-28,First Class,CUST-1184,Customer 1184,Consumer,Newark,New Jersey,East,Technology,Accessories,SanDisk Extreme SSD 2TB,4827.74,5,0.0,1369.43
+US-NEW-2025-10003,2025-05-26,2025-05-29,Second Class,CUST-1088,Customer 1088,Home Office,Seattle,Washington,West,Furniture,Tables,Bush Business L-Desk,1967.36,4,0.3,-182.12
+US-NEW-2025-10057,2025-05-27,2025-05-29,First Class,CUST-1098,Customer 1098,Consumer,Seattle,Washington,West,Technology,Copiers,Xerox WorkCentre 6515,2395.18,6,0.3,-160.28
+US-NEW-2025-10136,2025-05-27,2025-06-01,Standard Class,CUST-1081,Customer 1081,Consumer,Boston,Massachusetts,East,Technology,Phones,Cisco Smart IP Phone,4188.71,6,0.3,170.16
+US-NEW-2025-10544,2025-05-27,2025-06-01,Standard Class,CUST-1106,Customer 1106,Corporate,Denver,Colorado,West,Furniture,Furnishings,Deflect-O Chair Mat Pro,151.44,1,0.4,-37.57
+US-NEW-2025-10525,2025-05-28,2025-06-02,Standard Class,CUST-1209,Customer 1209,Consumer,Charlotte,North Carolina,South,Office Supplies,Storage,Fellowes Bankers Box Pack,646.86,7,0.0,142.44
+US-NEW-2025-10167,2025-05-28,2025-05-31,Second Class,CUST-1106,Customer 1106,Consumer,Los Angeles,California,West,Technology,Phones,Polycom Conference Unit,1779.97,4,0.15,52.59
+US-NEW-2025-10418,2025-05-28,2025-06-02,Standard Class,CUST-1014,Customer 1014,Home Office,Los Angeles,California,West,Office Supplies,Binders,Wilson Jones View Binder,1571.23,8,0.0,277.54
+US-NEW-2025-10039,2025-05-28,2025-05-30,First Class,CUST-1141,Customer 1141,Corporate,Chicago,Illinois,Central,Furniture,Chairs,Steelcase Series 1,156.11,1,0.3,-27.02
+US-NEW-2025-10505,2025-05-28,2025-06-02,Standard Class,CUST-1198,Customer 1198,Home Office,Charlotte,North Carolina,South,Furniture,Chairs,Steelcase Series 1,925.07,3,0.4,-279.55
+US-NEW-2025-10365,2025-05-29,2025-05-31,First Class,CUST-1133,Customer 1133,Corporate,Seattle,Washington,West,Office Supplies,Binders,Wilson Jones View Binder,905.97,4,0.0,199.59
+US-NEW-2025-10286,2025-05-29,2025-05-29,Same Day,CUST-1001,Customer 1001,Home Office,New York City,New York,East,Office Supplies,Paper,Xerox Multipurpose Paper Case,40.98,1,0.1,2.96
+US-NEW-2025-10527,2025-05-29,2025-06-03,Standard Class,CUST-1198,Customer 1198,Consumer,Dallas,Texas,Central,Furniture,Bookcases,Sauder Heritage Bookcase,1007.47,3,0.1,88.94
+US-NEW-2025-10327,2025-05-29,2025-06-01,Second Class,CUST-1013,Customer 1013,Corporate,Philadelphia,Pennsylvania,East,Office Supplies,Appliances,Keurig Commercial Brewer,1541.77,7,0.0,235.28
+US-NEW-2025-10547,2025-05-30,2025-06-01,First Class,CUST-1056,Customer 1056,Corporate,Charlotte,North Carolina,South,Furniture,Bookcases,Sauder Heritage Bookcase,823.81,5,0.3,-86.81
+US-NEW-2025-10555,2025-05-30,2025-06-01,First Class,CUST-1001,Customer 1001,Corporate,Philadelphia,Pennsylvania,East,Office Supplies,Binders,Fellowes Heavy-Duty Binder,104.9,1,0.15,10.63
+US-NEW-2025-10198,2025-05-30,2025-06-02,Second Class,CUST-1177,Customer 1177,Consumer,Denver,Colorado,West,Office Supplies,Storage,Fellowes Bankers Box Pack,133.01,1,0.0,22.55
+US-NEW-2025-10127,2025-05-31,2025-06-02,First Class,CUST-1200,Customer 1200,Consumer,Houston,Texas,Central,Technology,Phones,Polycom Conference Unit,1460.82,2,0.0,283.21
+US-NEW-2025-10508,2025-05-31,2025-05-31,Same Day,CUST-1112,Customer 1112,Corporate,Seattle,Washington,West,Furniture,Tables,Safco Conference Table 8ft,385.13,4,0.4,-93.6
+US-NEW-2025-10141,2025-05-31,2025-06-05,Standard Class,CUST-1032,Customer 1032,Corporate,Boston,Massachusetts,East,Technology,Phones,Polycom Conference Unit,262.91,1,0.0,36.84
+US-NEW-2025-10343,2025-05-31,2025-06-05,Standard Class,CUST-1097,Customer 1097,Consumer,New York City,New York,East,Furniture,Furnishings,Deflect-O Chair Mat Pro,3754.22,8,0.3,-587.1
+US-NEW-2025-10219,2025-06-01,2025-06-01,Same Day,CUST-1004,Customer 1004,Corporate,Philadelphia,Pennsylvania,East,Furniture,Bookcases,Sauder Heritage Bookcase,1014.53,4,0.4,-165.74
+US-NEW-2025-10135,2025-06-01,2025-06-06,Standard Class,CUST-1121,Customer 1121,Corporate,Denver,Colorado,West,Furniture,Bookcases,O'Sullivan 5-Shelf Unit,629.6,3,0.2,-34.04
+US-NEW-2025-10300,2025-06-02,2025-06-07,Standard Class,CUST-1180,Customer 1180,Consumer,Philadelphia,Pennsylvania,East,Office Supplies,Appliances,Fellowes Powershred 99Ci,1518.66,7,0.0,231.94
+US-NEW-2025-10502,2025-06-02,2025-06-04,First Class,CUST-1211,Customer 1211,Consumer,Denver,Colorado,West,Office Supplies,Binders,Wilson Jones View Binder,82.76,2,0.0,17.21
+US-NEW-2025-10466,2025-06-02,2025-06-07,Standard Class,CUST-1125,Customer 1125,Consumer,Seattle,Washington,West,Office Supplies,Storage,Fellowes Bankers Box Pack,365.83,3,0.0,87.99
+US-NEW-2025-10477,2025-06-03,2025-06-03,Same Day,CUST-1164,Customer 1164,Corporate,San Francisco,California,West,Technology,Phones,Cisco Smart IP Phone,4252.34,8,0.2,401.88
+US-NEW-2025-10105,2025-06-03,2025-06-08,Standard Class,CUST-1127,Customer 1127,Consumer,Los Angeles,California,West,Office Supplies,Appliances,Fellowes Powershred 99Ci,1585.94,8,0.0,211.25
+US-NEW-2025-10009,2025-06-04,2025-06-07,Second Class,CUST-1049,Customer 1049,Corporate,San Francisco,California,West,Technology,Accessories,Logitech MX Master Dock,2537.62,3,0.0,569.56
+US-NEW-2025-10249,2025-06-04,2025-06-06,First Class,CUST-1172,Customer 1172,Corporate,Atlanta,Georgia,South,Technology,Accessories,Belkin USB-C Hub Pro,2761.87,3,0.0,477.78
+US-NEW-2025-10326,2025-06-04,2025-06-09,Standard Class,CUST-1126,Customer 1126,Corporate,Boston,Massachusetts,East,Office Supplies,Appliances,Keurig Commercial Brewer,585.13,4,0.0,102.0
+US-NEW-2025-10589,2025-06-05,2025-06-10,Standard Class,CUST-1069,Customer 1069,Consumer,Dallas,Texas,Central,Office Supplies,Storage,Sterilite Modular File Crate,220.89,2,0.0,46.5
+US-NEW-2025-10575,2025-06-06,2025-06-08,First Class,CUST-1179,Customer 1179,Corporate,San Francisco,California,West,Office Supplies,Storage,Fellowes Bankers Box Pack,1175.73,6,0.0,197.95
+US-NEW-2025-10357,2025-06-06,2025-06-11,Standard Class,CUST-1214,Customer 1214,Corporate,Philadelphia,Pennsylvania,East,Office Supplies,Appliances,Fellowes Powershred 99Ci,933.08,6,0.0,175.13
+US-NEW-2025-10404,2025-06-06,2025-06-11,Standard Class,CUST-1099,Customer 1099,Consumer,Seattle,Washington,West,Technology,Machines,HP LaserJet Pro MFP,274.42,1,0.1,18.09
+US-NEW-2025-10091,2025-06-06,2025-06-09,Second Class,CUST-1031,Customer 1031,Corporate,Newark,New Jersey,East,Furniture,Bookcases,O'Sullivan 5-Shelf Unit,3055.4,5,0.3,-452.22
+US-NEW-2025-10340,2025-06-06,2025-06-11,Standard Class,CUST-1145,Customer 1145,Consumer,Dallas,Texas,Central,Furniture,Tables,Herman Miller Sayl Chair,3650.0,6,0.5,-1480.0
+US-NEW-2025-10328,2025-06-06,2025-06-09,Second Class,CUST-1205,Customer 1205,Consumer,San Francisco,California,West,Office Supplies,Storage,Fellowes Bankers Box Pack,823.35,5,0.15,0.6
+US-NEW-2025-10416,2025-06-07,2025-06-12,Standard Class,CUST-1061,Customer 1061,Home Office,San Francisco,California,West,Office Supplies,Appliances,Keurig Commercial Brewer,394.98,3,0.3,-3.16
+US-NEW-2025-10191,2025-06-07,2025-06-07,Same Day,CUST-1111,Customer 1111,Home Office,Dallas,Texas,Central,Office Supplies,Paper,Xerox Multipurpose Paper Case,283.73,5,0.2,2.32
+US-NEW-2025-10010,2025-06-07,2025-06-12,Standard Class,CUST-1159,Customer 1159,Corporate,New York City,New York,East,Furniture,Tables,Bretford Training Desk,280.02,1,0.1,2.68
+US-NEW-2025-10121,2025-06-07,2025-06-09,First Class,CUST-1190,Customer 1190,Corporate,Boston,Massachusetts,East,Technology,Copiers,Xerox WorkCentre 6515,677.12,1,0.0,149.5
+US-NEW-2025-10379,2025-06-07,2025-06-10,Second Class,CUST-1040,Customer 1040,Consumer,New York City,New York,East,Technology,Machines,Brother Enterprise Scanner,1507.72,3,0.2,113.81
+US-NEW-2025-10184,2025-06-08,2025-06-13,Standard Class,CUST-1044,Customer 1044,Home Office,Chicago,Illinois,Central,Office Supplies,Paper,Hammermill Laser Print Ream,494.15,6,0.0,103.35
+US-NEW-2025-10222,2025-06-08,2025-06-10,First Class,CUST-1066,Customer 1066,Consumer,New York City,New York,East,Technology,Accessories,Belkin USB-C Hub Pro,3005.2,3,0.1,469.99
+US-NEW-2025-10473,2025-06-09,2025-06-14,Standard Class,CUST-1213,Customer 1213,Consumer,Seattle,Washington,West,Technology,Copiers,Xerox WorkCentre 6515,2045.09,8,0.15,123.94
+US-NEW-2025-10452,2025-06-09,2025-06-14,Standard Class,CUST-1190,Customer 1190,Corporate,Minneapolis,Minnesota,Central,Technology,Machines,Brother Enterprise Scanner,3968.37,6,0.0,1025.36
+US-NEW-2025-10451,2025-06-10,2025-06-12,First Class,CUST-1106,Customer 1106,Consumer,Seattle,Washington,West,Office Supplies,Storage,Fellowes Bankers Box Pack,718.76,4,0.0,151.26
+US-NEW-2025-10324,2025-06-10,2025-06-13,Second Class,CUST-1014,Customer 1014,Consumer,Atlanta,Georgia,South,Office Supplies,Appliances,Fellowes Powershred 99Ci,208.95,2,0.2,-5.0
+US-NEW-2025-10186,2025-06-10,2025-06-15,Standard Class,CUST-1029,Customer 1029,Corporate,Seattle,Washington,West,Furniture,Chairs,HON Ignition Ergonomic Chair,2597.6,4,0.2,-137.08
+US-NEW-2025-10470,2025-06-10,2025-06-15,Standard Class,CUST-1092,Customer 1092,Home Office,Nashville,Tennessee,South,Furniture,Bookcases,O'Sullivan 5-Shelf Unit,1167.5,3,0.2,-65.93
+US-NEW-2025-10042,2025-06-10,2025-06-10,Same Day,CUST-1123,Customer 1123,Consumer,Philadelphia,Pennsylvania,East,Furniture,Chairs,Steelcase Series 1,1805.38,4,0.3,-381.46
+US-NEW-2025-10139,2025-06-10,2025-06-13,Second Class,CUST-1033,Customer 1033,Home Office,Denver,Colorado,West,Technology,Machines,Epson EcoTank Commercial,1906.63,8,0.0,334.05
+US-NEW-2025-10580,2025-06-10,2025-06-15,Standard Class,CUST-1111,Customer 1111,Home Office,Dallas,Texas,Central,Office Supplies,Paper,Xerox Multipurpose Paper Case,180.44,5,0.1,16.64
+US-NEW-2025-10188,2025-06-10,2025-06-15,Standard Class,CUST-1126,Customer 1126,Consumer,Philadelphia,Pennsylvania,East,Office Supplies,Appliances,Fellowes Powershred 99Ci,190.24,3,0.3,-12.01
+US-NEW-2025-10125,2025-06-11,2025-06-11,Same Day,CUST-1048,Customer 1048,Consumer,Houston,Texas,Central,Office Supplies,Appliances,Keurig Commercial Brewer,182.93,1,0.1,14.73
+US-NEW-2025-10354,2025-06-11,2025-06-16,Standard Class,CUST-1008,Customer 1008,Consumer,Seattle,Washington,West,Office Supplies,Binders,Fellowes Heavy-Duty Binder,178.19,1,0.0,35.38
+US-NEW-2025-10509,2025-06-11,2025-06-16,Standard Class,CUST-1203,Customer 1203,Home Office,Minneapolis,Minnesota,Central,Technology,Machines,Brother Enterprise Scanner,768.51,2,0.2,13.23
+US-NEW-2025-10029,2025-06-11,2025-06-13,First Class,CUST-1124,Customer 1124,Consumer,Chicago,Illinois,Central,Office Supplies,Appliances,Keurig Commercial Brewer,121.7,1,0.0,20.47
+US-NEW-2025-10032,2025-06-11,2025-06-16,Standard Class,CUST-1145,Customer 1145,Consumer,Los Angeles,California,West,Technology,Phones,Polycom Conference Unit,5613.47,8,0.0,1186.11
+US-NEW-2025-10372,2025-06-11,2025-06-11,Same Day,CUST-1113,Customer 1113,Corporate,Seattle,Washington,West,Technology,Machines,Brother Enterprise Scanner,8693.3,8,0.0,2112.58
+US-NEW-2025-10238,2025-06-12,2025-06-17,Standard Class,CUST-1150,Customer 1150,Home Office,Newark,New Jersey,East,Technology,Copiers,Canon imageRUNNER Advance,674.19,1,0.0,162.07
+US-NEW-2025-10174,2025-06-12,2025-06-15,Second Class,CUST-1110,Customer 1110,Corporate,Los Angeles,California,West,Furniture,Chairs,Herman Miller Sayl Chair,3051.75,7,0.1,96.54
+US-NEW-2025-10392,2025-06-12,2025-06-17,Standard Class,CUST-1161,Customer 1161,Corporate,San Francisco,California,West,Office Supplies,Appliances,Keurig Commercial Brewer,253.48,6,0.0,45.94
+US-NEW-2025-10319,2025-06-12,2025-06-15,Second Class,CUST-1210,Customer 1210,Consumer,Newark,New Jersey,East,Furniture,Chairs,HON Ignition Ergonomic Chair,1153.17,4,0.1,46.15
+US-NEW-2025-10112,2025-06-12,2025-06-14,First Class,CUST-1142,Customer 1142,Consumer,Seattle,Washington,West,Technology,Phones,Cisco Smart IP Phone,7463.61,7,0.0,1891.13
+US-NEW-2025-10276,2025-06-13,2025-06-18,Standard Class,CUST-1205,Customer 1205,Corporate,Chicago,Illinois,Central,Technology,Machines,Epson EcoTank Commercial,537.9,1,0.0,135.34
+US-NEW-2025-10352,2025-06-13,2025-06-16,Second Class,CUST-1048,Customer 1048,Corporate,San Francisco,California,West,Office Supplies,Appliances,Keurig Commercial Brewer,286.9,3,0.2,-2.11
+US-NEW-2025-10132,2025-06-13,2025-06-16,Second Class,CUST-1187,Customer 1187,Home Office,Houston,Texas,Central,Technology,Machines,Epson EcoTank Commercial,2714.47,4,0.0,546.28
+US-NEW-2025-10349,2025-06-14,2025-06-19,Standard Class,CUST-1074,Customer 1074,Consumer,New York City,New York,East,Furniture,Bookcases,O'Sullivan 5-Shelf Unit,3334.8,6,0.1,-16.18
+US-NEW-2025-10055,2025-06-14,2025-06-19,Standard Class,CUST-1141,Customer 1141,Consumer,Philadelphia,Pennsylvania,East,Technology,Phones,Polycom Conference Unit,1741.38,5,0.0,304.84
+US-NEW-2025-10306,2025-06-14,2025-06-16,First Class,CUST-1043,Customer 1043,Consumer,Houston,Texas,Central,Office Supplies,Binders,Fellowes Heavy-Duty Binder,577.69,5,0.3,-52.65
+US-NEW-2025-10252,2025-06-14,2025-06-19,Standard Class,CUST-1031,Customer 1031,Home Office,New York City,New York,East,Office Supplies,Binders,Wilson Jones View Binder,761.96,6,0.0,150.92
+US-NEW-2025-10232,2025-06-15,2025-06-20,Standard Class,CUST-1212,Customer 1212,Home Office,Miami,Florida,South,Office Supplies,Appliances,Keurig Commercial Brewer,909.57,5,0.0,166.98
+US-NEW-2025-10397,2025-06-15,2025-06-20,Standard Class,CUST-1157,Customer 1157,Home Office,Minneapolis,Minnesota,Central,Technology,Accessories,SanDisk Extreme SSD 2TB,6913.3,6,0.0,1451.06
+US-NEW-2025-10054,2025-06-16,2025-06-21,Standard Class,CUST-1056,Customer 1056,Consumer,San Francisco,California,West,Technology,Copiers,Xerox WorkCentre 6515,3708.08,3,0.0,547.84
+US-NEW-2025-10224,2025-06-17,2025-06-22,Standard Class,CUST-1159,Customer 1159,Corporate,Boston,Massachusetts,East,Technology,Phones,Cisco Smart IP Phone,637.65,1,0.1,100.3
+US-NEW-2025-10414,2025-06-17,2025-06-22,Standard Class,CUST-1175,Customer 1175,Consumer,New York City,New York,East,Office Supplies,Storage,Sterilite Modular File Crate,637.69,3,0.0,113.77
+US-NEW-2025-10350,2025-06-17,2025-06-19,First Class,CUST-1054,Customer 1054,Consumer,Denver,Colorado,West,Furniture,Bookcases,Sauder Heritage Bookcase,2435.26,7,0.2,-326.41
+US-NEW-2025-10226,2025-06-17,2025-06-20,Second Class,CUST-1104,Customer 1104,Consumer,Atlanta,Georgia,South,Furniture,Furnishings,Deflect-O Chair Mat Pro,4725.78,8,0.2,-232.57
+US-NEW-2025-10570,2025-06-18,2025-06-23,Standard Class,CUST-1020,Customer 1020,Corporate,San Francisco,California,West,Office Supplies,Storage,Fellowes Bankers Box Pack,354.92,3,0.0,47.63
+US-NEW-2025-10244,2025-06-18,2025-06-21,Second Class,CUST-1089,Customer 1089,Home Office,Chicago,Illinois,Central,Technology,Accessories,SanDisk Extreme SSD 2TB,4647.22,4,0.0,588.82
+US-NEW-2025-10030,2025-06-19,2025-06-19,Same Day,CUST-1155,Customer 1155,Corporate,Seattle,Washington,West,Technology,Phones,Samsung Galaxy Enterprise,2201.61,2,0.0,459.69
+US-NEW-2025-10548,2025-06-19,2025-06-24,Standard Class,CUST-1005,Customer 1005,Corporate,Miami,Florida,South,Office Supplies,Storage,Fellowes Bankers Box Pack,261.33,3,0.3,-15.74
+US-NEW-2025-10158,2025-06-20,2025-06-25,Standard Class,CUST-1080,Customer 1080,Consumer,Houston,Texas,Central,Technology,Copiers,Xerox WorkCentre 6515,2366.84,3,0.15,201.55
+US-NEW-2025-10180,2025-06-20,2025-06-25,Standard Class,CUST-1195,Customer 1195,Corporate,Miami,Florida,South,Technology,Phones,Cisco Smart IP Phone,5338.67,8,0.0,970.34
+US-NEW-2025-10005,2025-06-21,2025-06-26,Standard Class,CUST-1150,Customer 1150,Home Office,San Francisco,California,West,Technology,Phones,Polycom Conference Unit,8653.02,8,0.0,2116.21
+US-NEW-2025-10273,2025-06-21,2025-06-26,Standard Class,CUST-1010,Customer 1010,Home Office,Charlotte,North Carolina,South,Technology,Accessories,SanDisk Extreme SSD 2TB,3806.06,7,0.0,885.82
+US-NEW-2025-10465,2025-06-21,2025-06-26,Standard Class,CUST-1091,Customer 1091,Consumer,Newark,New Jersey,East,Technology,Copiers,Canon imageRUNNER Advance,1283.02,5,0.0,263.37
+US-NEW-2025-10179,2025-06-22,2025-06-27,Standard Class,CUST-1007,Customer 1007,Corporate,Denver,Colorado,West,Furniture,Bookcases,Sauder Heritage Bookcase,1016.55,4,0.4,-248.87
+US-NEW-2025-10247,2025-06-23,2025-06-26,Second Class,CUST-1152,Customer 1152,Consumer,Minneapolis,Minnesota,Central,Furniture,Furnishings,Deflect-O Chair Mat Pro,1030.99,3,0.2,-22.43
+US-NEW-2025-10461,2025-06-23,2025-06-25,First Class,CUST-1066,Customer 1066,Corporate,Los Angeles,California,West,Office Supplies,Binders,Fellowes Heavy-Duty Binder,85.24,1,0.2,2.28
+US-NEW-2025-10341,2025-06-23,2025-06-25,First Class,CUST-1077,Customer 1077,Corporate,Seattle,Washington,West,Technology,Phones,Cisco Smart IP Phone,7186.66,8,0.1,854.28
+US-NEW-2025-10427,2025-06-23,2025-06-26,Second Class,CUST-1115,Customer 1115,Corporate,New York City,New York,East,Technology,Machines,Epson EcoTank Commercial,770.1,2,0.0,141.84
+US-NEW-2025-10138,2025-06-24,2025-06-29,Standard Class,CUST-1087,Customer 1087,Corporate,Denver,Colorado,West,Furniture,Chairs,HON Ignition Ergonomic Chair,226.76,2,0.3,-26.17
+US-NEW-2025-10038,2025-06-24,2025-06-26,First Class,CUST-1201,Customer 1201,Home Office,Atlanta,Georgia,South,Technology,Copiers,Xerox WorkCentre 6515,1662.12,2,0.15,77.69
+US-NEW-2025-10371,2025-06-24,2025-06-29,Standard Class,CUST-1186,Customer 1186,Corporate,Los Angeles,California,West,Technology,Machines,HP LaserJet Pro MFP,4598.51,6,0.0,1030.41
+US-NEW-2025-10140,2025-06-24,2025-06-29,Standard Class,CUST-1147,Customer 1147,Corporate,Charlotte,North Carolina,South,Technology,Accessories,Belkin USB-C Hub Pro,3592.89,3,0.0,863.74
+US-NEW-2025-10568,2025-06-24,2025-06-27,Second Class,CUST-1015,Customer 1015,Home Office,Denver,Colorado,West,Technology,Machines,Epson EcoTank Commercial,1547.24,2,0.3,-30.95
+US-NEW-2025-10246,2025-06-25,2025-06-28,Second Class,CUST-1153,Customer 1153,Consumer,Minneapolis,Minnesota,Central,Technology,Accessories,Belkin USB-C Hub Pro,3982.43,4,0.0,800.55
+US-NEW-2025-10337,2025-06-25,2025-06-28,Second Class,CUST-1023,Customer 1023,Corporate,Denver,Colorado,West,Technology,Copiers,Canon imageRUNNER Advance,5904.56,8,0.0,1404.56
+US-NEW-2025-10041,2025-06-26,2025-06-28,First Class,CUST-1164,Customer 1164,Consumer,Nashville,Tennessee,South,Technology,Accessories,Logitech MX Master Dock,1808.17,3,0.0,309.4
+US-NEW-2025-10335,2025-06-26,2025-07-01,Standard Class,CUST-1042,Customer 1042,Consumer,Philadelphia,Pennsylvania,East,Technology,Copiers,Xerox WorkCentre 6515,1451.04,4,0.0,298.5
+US-NEW-2025-10320,2025-06-27,2025-07-02,Standard Class,CUST-1018,Customer 1018,Consumer,Philadelphia,Pennsylvania,East,Office Supplies,Binders,Wilson Jones View Binder,132.85,2,0.0,20.86
+US-NEW-2025-10083,2025-06-27,2025-06-30,Second Class,CUST-1205,Customer 1205,Corporate,Seattle,Washington,West,Technology,Phones,Samsung Galaxy Enterprise,2335.45,7,0.15,166.39
+US-NEW-2025-10177,2025-06-28,2025-07-03,Standard Class,CUST-1116,Customer 1116,Consumer,Houston,Texas,Central,Office Supplies,Paper,Hammermill Laser Print Ream,617.17,3,0.0,87.27
+US-NEW-2025-10559,2025-06-29,2025-07-04,Standard Class,CUST-1119,Customer 1119,Consumer,Dallas,Texas,Central,Office Supplies,Appliances,Keurig Commercial Brewer,805.48,6,0.2,-5.19
+US-NEW-2025-10563,2025-06-29,2025-07-04,Standard Class,CUST-1112,Customer 1112,Corporate,Minneapolis,Minnesota,Central,Office Supplies,Paper,Hammermill Laser Print Ream,271.06,3,0.2,4.85
+US-NEW-2025-10401,2025-06-29,2025-07-04,Standard Class,CUST-1212,Customer 1212,Corporate,Chicago,Illinois,Central,Office Supplies,Paper,Xerox Multipurpose Paper Case,420.29,5,0.0,34.7
+US-NEW-2025-10478,2025-06-29,2025-07-04,Standard Class,CUST-1099,Customer 1099,Home Office,San Francisco,California,West,Furniture,Furnishings,Eldon Executive Desk Pad,1078.73,3,0.2,-21.89
+US-NEW-2025-10275,2025-06-29,2025-07-04,Standard Class,CUST-1023,Customer 1023,Corporate,Seattle,Washington,West,Technology,Machines,HP LaserJet Pro MFP,5953.16,7,0.0,1452.92
+US-NEW-2025-10216,2025-06-30,2025-07-05,Standard Class,CUST-1043,Customer 1043,Home Office,Seattle,Washington,West,Furniture,Chairs,Herman Miller Sayl Chair,2230.67,8,0.2,-46.08
